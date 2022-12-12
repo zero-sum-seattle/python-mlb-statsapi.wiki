@@ -8,7 +8,7 @@ Welcome to the python-mlb-statsapi wiki!
 
 Get started at [https://github.com/zero-sum-seattle/python-mlb-statsapi](https://github.com/zero-sum-seattle/python-mlb-statsapi)!
 
-###### *This is an educational project so no commercial use.*
+*This is an educational project so no commercial use.*
 
 ## Copyright Notice
 * This package and its authors are not affiliated with MLB or any MLB team. This API wrapper interfaces with MLB's Stats API. Use of MLB data is subject to the notice posted at http://gdx.mlb.com/components/copyright.txt.
@@ -56,6 +56,10 @@ Create an instance of mlb
 Now use it to pull information related to MLB Rosters, Teams, Players, stats... ect.
 
 ```
+import mlbstatsapi
+
+mlb = mlbstatsapi.Mlb()
+
 oak_id = mlb.get_team_id("Oakland Athletics")
 print (oak_id)
 
