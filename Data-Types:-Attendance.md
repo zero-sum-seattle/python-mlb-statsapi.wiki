@@ -333,7 +333,7 @@
 #### Mlb stats api Query:   
 ```https://statsapi.mlb.com/api/v1/attendance?teamId=110&leagueId=103&season=2014&leagueListId=mlb&gameType=D```
 
-#### Equivelant with *python-mlb-statsapi*:   
+#### *python-mlb-statsapi* Equivalent:   
 ```
 import mlbstatsapi
 
