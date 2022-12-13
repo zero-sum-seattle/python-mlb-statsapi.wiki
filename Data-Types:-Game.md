@@ -10,7 +10,7 @@ _To be added_
 _To be added_
 
 
-## Example output from MLB stats api endpoint
+## Example usage with MLB stats api endpoint
 
 #### Mlb stats api Query:   
 ```https://statsapi.mlb.com/api/v1.1/game/534196/feed/live```
