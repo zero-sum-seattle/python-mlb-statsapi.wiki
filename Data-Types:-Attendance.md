@@ -1,5 +1,3 @@
-# Attendace
-
 ## Structure
 
 <details open>
