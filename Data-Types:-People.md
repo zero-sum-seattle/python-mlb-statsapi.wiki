@@ -69,14 +69,14 @@ Description: Return list of all people for sport_id
 <details>
 <summary>primaryposition : Position </summary>
 * Person primary position 
-<details>
+</details>
 
 <details>
 <summary>pitchhand : PitchHand </summary>
 * Person primary position 
-<details>
+</details>
 
 <details>
 <summary>batside : BatSide </summary>
 * Person's BatSide 
-<details>
+</details>
