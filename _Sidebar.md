@@ -196,3 +196,85 @@ All Person attributes: Link to person
 
 </details>
 <!-- End Data structures -->
+
+
+<!-- Start Drafts -->
+<details>
+<summary>Drafts</summary>
+<blockquote>
+
+round: str     
+<!-- Start Draft -->
+<details>
+<summary>picks: List[DraftPick] </summary>
+<blockquote>
+
+</blockquote>
+</details>
+<!-- End Draft -->
+
+</blockquote>
+</details>
+<!-- End Drafts -->
+
+<!-- Start Person -->
+<details>
+<summary>Person</summary>
+<blockquote>
+
+id: int
+link: str
+primaryposition: Union[Position, Dict[str, Any]] = field(default_factory=dict)
+pitchhand: Union[PitchHand, Dict[str, Any]] = field(default_factory=dict)
+batside: Union[BatSide, Dict[str, Any]] = field(default_factory=dict)
+fullname: Optional[str] = None
+firstname: Optional[str] = None
+lastname: Optional[str] = None
+primarynumber: Optional[str] = None
+birthdate: Optional[str] = None
+currentteam: Optional[str] = None
+currentage: Optional[str] = None
+birthcity: Optional[str] = None
+birthstateprovince: Optional[str] = None
+height: Optional[str] = None
+weight: Optional[int] = None
+active: Optional[bool] = None
+usename: Optional[str] = None
+middlename: Optional[str] = None
+boxscorename: Optional[str] = None
+nickname: Optional[str] = None
+draftyear: Optional[int] = None
+mlbdebutdate: Optional[str] = None
+namefirstlast: Optional[str] = None
+nameslug: Optional[str] = None
+firstlastname: Optional[str] = None
+lastfirstname: Optional[str] = None
+lastinitname: Optional[str] = None
+initlastname: Optional[str] = None
+fullfmlname: Optional[str] = None
+fulllfmname: Optional[str] = None
+birthcountry: Optional[str] = None
+pronunciation: Optional[str] = None
+strikezonetop: Optional[float] = None
+strikezonebottom: Optional[float] = None
+nametitle: Optional[str] = None
+gender: Optional[str] = None
+isplayer: Optional[bool] = None
+isverified: Optional[bool] = None
+namematrilineal: Optional[str] = None
+deathdate: Optional[str] = None
+deathcity: Optional[str] = None
+deathcountry: Optional[str] = None
+deathstateprovince: Optional[str] = None
+lastplayeddate: Optional[str] = None
+uselastname: Optional[str] = None
+namesuffix: Optional[str] = None
+
+</blockquote>
+</details>
+<!-- End Person -->
+
+</blockquote>
+
+</details>
+<!-- End Data structures -->
