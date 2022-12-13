@@ -1,6 +1,8 @@
+# Attendace
+
 ## Structure
 
-<details open>
+<details >
 
 <summary> aggregatetotals : AttendanceTotals</summary>
 
@@ -84,7 +86,7 @@
 </details>
 <!-- End aggregatetotals -->
 
-<details open>
+<details >
 <summary>records : List[AttendanceRecords]</summary>
 
 + Dataclass: [AttendanceRecords](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L58)]
@@ -168,7 +170,7 @@
 * Attendance high date   
 </details>
 
-<details open>
+<details >
 <summary>attendancehighgame : AttendanceHighLowGame</summary>
 
 + Dataclass: [AttendanceHighLowGame](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L19)
@@ -186,7 +188,7 @@
 * games endpoint link
 </details>
 
-<details open>
+<details >
 <summary>content : AttendanceHighLowGameContent</summary>
 
 + Dataclass: [AttendanceHighLowGameContent](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L7)
@@ -224,7 +226,7 @@
 * Attendance low date   
 </details>
 
-<details open>
+<details >
 <summary>attendancelowgame : AttendanceHighLowGame  </summary>
 
 <blockquote>
@@ -241,7 +243,7 @@
 * games endpoint link
 </details>
 
-<details open>
+<details >
 <summary>content : AttendanceHighLowGameContent </summary>
 
 + Dataclass: [AttendanceHighLowGameContent](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L7)
@@ -291,7 +293,7 @@
 * Attendance total home   
 </details>
 
-<details open>
+<details >
 <summary>gametype : AttendenceGameType  </summary>
 
 + Dataclass: [AttendenceGameType](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L43)
@@ -333,7 +335,7 @@
 #### Mlb stats api Query:   
 ```https://statsapi.mlb.com/api/v1/attendance?teamId=110&leagueId=103&season=2014&leagueListId=mlb&gameType=D```
 
-#### *python-mlb-statsapi* Equivalent:   
+#### Equivelant with *python-mlb-statsapi*:   
 ```
 import mlbstatsapi
 
