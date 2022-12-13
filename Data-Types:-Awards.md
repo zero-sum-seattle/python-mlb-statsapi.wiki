@@ -25,8 +25,124 @@ Description: Return a list of awards
 
 **Attributes are expandable and collapsable - [Link to award dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/awards/attributes.py)**
 
+<details>
+<summary>id : str  </summary>
 
-_To be added_
+* Award id 
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* Name of the award 
+</details>
+
+<details>
+<summary>date : str  </summary>
+
+* Date of when award was given 
+</details>
+
+<details>
+<summary>season : str  </summary>
+
+* Season award is for/from 
+</details>
+
+<details>
+<summary>team : Team  </summary>
+
+* Team award was to/ Player is from. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/wiki/Data-Types:-Team)
+
+<blockquote>
+
+<details>
+<summary>id : int</summary>
+
+* id number of the team
+</details>
+
+<details>
+<summary>link : str</summary>
+
+* The API link for the team
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>player : Person  </summary>
+
+* Person award is for. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/wiki/Data-Types:-People)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person 
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person 
+</details>
+
+<details>
+<summary> primaryPosition : Position  </summary>
+
++ Dataclass: [AttendanceTotals](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L142)
+<blockquote>
+
+<details>
+<summary>code: str  </summary>
+
+* code number of the Position 
+</details>
+
+<details>
+<summary>name: str  </summary>
+
+* the name of the Position 
+</details>
+
+<details>
+<summary>type: str  </summary>
+
+* the type of the Position 
+</details>
+
+<details>
+<summary>abbreviation: str  </summary>
+
+* the abbreviation of the Position 
+</details>
+
+
+</blockquote>
+
+</details>
+
+
+<details>
+<summary>namefirstlast : str  </summary>
+
+* The first and last name of the Person 
+</details>
+
+<blockquote>
+
+</details>
+
+<details>
+<summary>notes : str  None  </summary>
+
+* Any notes associated with award 
+</details>
+
 
 
 ## Example output from MLB stats api endpoint
