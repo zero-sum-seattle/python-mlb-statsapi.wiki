@@ -24,7 +24,7 @@ Description: Returns attendance data based on teamId, leagueId, or leagueListId.
 
 ## Attendance Structure
 
-**Objects in description are expandable and collapsable**
+**[Attendance](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/attendances/attendance.py) attributes are expandable and collapsable**
 
 <details >
 
