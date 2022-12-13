@@ -31,7 +31,7 @@ Description: Return all divisons
 **Attributes are expandable and collapsable - [Link to Division dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/divisions/division.py)**
 
 
-
+_To be added_
 
 
 ## Example output from MLB stats api endpoint
