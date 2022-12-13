@@ -58,13 +58,13 @@ Description: Return list of all people for sport_id
 
 <details>
 <summary>id : int  </summary>
-
 * People id 
 </details>
+
 <details>
 <summary>link : str </summary>
 * link to people endpoint
-<details>
+</details>
 
 <details>
 <summary>primaryposition : Position </summary>
