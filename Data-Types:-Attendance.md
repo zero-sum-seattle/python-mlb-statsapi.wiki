@@ -24,7 +24,7 @@ Description: Returns attendance data based on teamId, leagueId, or leagueListId.
 
 ## Attendance Structure
 
-##### Objects in description are expandable and collapsable 
+**Objects in description are expandable and collapsable**
 
 <details >
 
