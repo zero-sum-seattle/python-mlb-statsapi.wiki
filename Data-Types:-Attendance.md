@@ -1,0 +1,415 @@
+# Attendace
+
+## Structure
+
+<details open>
+
+<summary> aggregatetotals : AttendanceTotals</summary>
+
++ Dataclass: [AttendanceTotals](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L142)
+<blockquote>
+
+<details>
+<summary>openingstotalaway : int  </summary>
+
+* Total amount of opening game attendance number 
+</details>
+
+<details>
+<summary>openingstotalhome : int   </summary>
+
+* Total amount of opening home game attendance number   
+</details>
+
+    
+<details>
+<summary>openingstotallost : int   </summary>
+    
+* Total amount of opening games lost   
+</details>
+
+<details>
+<summary>openingstotalytd : int   </summary>
+    
+* Total amount of opening games year to date   
+</details>   
+
+<details>
+<summary>attendanceaverageaway : int   </summary>
+
+* Average away game attendance   
+</details>
+
+<details>
+<summary>attendanceaveragehome : int   </summary>
+
+* Average home game attendance   
+</details>
+
+<details>
+<summary>attendanceaverageytd : int   </summary>
+
+* Average attendance year to date   
+</details>
+
+<details>
+<summary>attendancehigh : int   </summary>
+
+* Attendance high   
+</details>
+
+<details>
+<summary>attendancehighdate : str   </summary>
+
+* Attendance high date   
+</details>
+
+<details>
+<summary>attendancetotal : int   </summary>
+
+* Attendance total   
+</details>
+
+<details>
+<summary>attendancetotalaway : int   </summary>
+
+* Attendace total away   
+</details>
+
+<details>
+<summary>attendancetotalhome : int   </summary>
+
+* Attendance total home   
+</details>
+
+</blockquote>
+</details>
+<!-- End aggregatetotals -->
+
+<details open>
+<summary>records : List[AttendanceRecords]</summary>
+
++ Dataclass: [AttendanceRecords](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L58)]
+<blockquote>
+
+<details>
+<summary>openingstotal : int  </summary>
+
+* Total amount of openings   
+</details>
+
+<details>
+<summary>openingstotalaway : int  </summary>
+
+* Total amount of opening away games   
+</details>
+
+<details>
+<summary>openingstotalhome : int  </summary>
+
+* Total amount of opening home games   
+</details>
+
+<details>
+<summary>openingstotallost : int  </summary>
+
+* Total amount of openings lost   
+</details>
+
+<details>
+<summary>gamestotal : int  </summary>
+
+* Total amount of games   
+</details>
+
+<details>
+<summary>gamesawaytotal : int  </summary>
+
+* Total amount of away games   
+</details>
+
+<details>
+<summary>gameshometotal : int  </summary>
+
+* Total amount of home games   
+</details>
+
+<details>
+<summary>year : str  </summary>
+
+* Year as a string   
+</details>
+
+<details>
+<summary>attendanceaverageaway : int  </summary>
+
+* Average attendance for away games   
+</details>
+
+<details>
+<summary>attendanceaveragehome : int  </summary>
+
+* Average attendance for home games   
+</details>
+
+<details>
+<summary>attendanceaverageytd : int  </summary>
+
+* Average attendance year to date   
+</details>
+
+<details>
+<summary>attendancehigh : int  </summary>
+
+* Attendance High number   
+</details>
+
+<details>
+<summary>attendancehighdate : str  </summary>
+
+* Attendance high date   
+</details>
+
+<details open>
+<summary>attendancehighgame : AttendanceHighLowGame</summary>
+
++ Dataclass: [AttendanceHighLowGame](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L19)
+<blockquote>
+
+<details>
+<summary>gamepk : int  </summary>
+
+* Games Id number
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* games endpoint link
+</details>
+
+<details open>
+<summary>content : AttendanceHighLowGameContent</summary>
+
++ Dataclass: [AttendanceHighLowGameContent](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L7)
+<blockquote>
+
+<details>
+<summary>link : str  </summary>
+
+* games content endpoint link
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>daynight : str  </summary>
+
+* Type of time of day for game
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>attendancelow : int  </summary>
+
+* Attendance low number   
+</details>
+
+<details>
+<summary>attendancelowdate : str  </summary>
+
+* Attendance low date   
+</details>
+
+<details open>
+<summary>attendancelowgame : AttendanceHighLowGame  </summary>
+
+<blockquote>
+
+<details>
+<summary>gamepk : int </summary>
+
+* Games Id number
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* games endpoint link
+</details>
+
+<details open>
+<summary>content : AttendanceHighLowGameContent </summary>
+
++ Dataclass: [AttendanceHighLowGameContent](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L7)
+<blockquote>
+
+<details>
+<summary>link : str </summary>
+
+* games content endpoint link
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>daynight : str </summary>
+
+* Type of time of day for game
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>attendanceopeningaverage : int  </summary>
+
+* Attendance opening average   
+</details>
+
+<details>
+<summary>attendancetotal : int  </summary>
+
+* Attendance total   
+</details>
+
+<details>
+<summary>attendancetotalaway : int  </summary>
+
+* Attendance total away   
+</details>
+
+<details>
+<summary>attendancetotalhome : int  </summary>
+
+* Attendance total home   
+</details>
+
+<details open>
+<summary>gametype : AttendenceGameType  </summary>
+
++ Dataclass: [AttendenceGameType](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/ef5c8bd1d59a30345ab6a70fa0aa6f5910489a9a/mlbstatsapi/models/attendances/attributes.py#L43)
+<blockquote>
+
+<details>
+<summary>id : str  </summary>
+
+* Game type id 
+</details>
+
+<details>
+<summary>description : str  </summary>
+
+* Game type description
+</details>
+<!-- End Game Type -->
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>team : Team  </summary>
+
+* Team   
+</details>
+
+
+</blockquote>
+
+</details>
+<!-- End records -->
+
+
+
+## Example output from MLB stats api endpoint
+
+#### Mlb stats api Query:   
+```https://statsapi.mlb.com/api/v1/attendance?teamId=110&leagueId=103&season=2014&leagueListId=mlb&gameType=D```
+
+#### Equivelant with *python-mlb-statsapi*:   
+```
+import mlbstatsapi
+
+mlb = mlbstatsapi.Mlb()
+
+mlb.get_attendance(team_id = 110, league_id = 103, league_list_id = 'mlb', gameType = 'd', season = 2014)
+```
+#### Json returned from mlb stats api
+
+```
+{
+    "copyright": "Copyright 2022 MLB Advanced Media, L.P. Use of any content on this page acknowledges agreement to the
+terms posted here http: //gdx.mlb.com/components/copyright.txt",
+    "records": [
+        {
+            "openingsTotal": 3,
+            "openingsTotalAway": 1,
+            "openingsTotalHome": 2,
+            "openingsTotalLost": 0,
+            "gamesTotal": 3,
+            "gamesAwayTotal": 1,
+            "gamesHomeTotal": 2,
+            "year": "2014",
+            "attendanceAverageAway": 43013,
+            "attendanceAverageHome": 47950,
+            "attendanceAverageYtd": 46304,
+            "attendanceHigh": 48058,
+            "attendanceHighDate": "2014-10-03T00:00:00",
+            "attendanceHighGame": {
+                "gamePk": 416350,
+                "link": "/api/v1.1/game/416350/feed/live",
+                "content": {
+                    "link": "/api/v1/game/416350/content"
+                },
+                "dayNight": "day"
+            },
+            "attendanceLow": 47842,
+            "attendanceLowDate": "2014-10-02T00:00:00",
+            "attendanceLowGame": {
+                "gamePk": 416348,
+                "link": "/api/v1.1/game/416348/feed/live",
+                "content": {
+                    "link": "/api/v1/game/416348/content"
+                },
+                "dayNight": "day"
+            },
+            "attendanceOpeningAverage": 47950,
+            "attendanceTotal": 138913,
+            "attendanceTotalAway": 43013,
+            "attendanceTotalHome": 95900,
+            "gameType": {
+                "id": "D",
+                "description": "Division Series"
+            },
+            "team": {
+                "id": 110,
+                "name": "Baltimore Orioles",
+                "link": "/api/v1/teams/110"
+            }
+        }
+    ],
+    "aggregateTotals": {
+        "openingsTotalAway": 1,
+        "openingsTotalHome": 2,
+        "openingsTotalLost": 0,
+        "openingsTotalYtd": 0,
+        "attendanceAverageAway": 43013,
+        "attendanceAverageHome": 47950,
+        "attendanceAverageYtd": 46304,
+        "attendanceHigh": 48058,
+        "attendanceHighDate": "2014-10-03T00:00:00",
+        "attendanceTotal": 138913,
+        "attendanceTotalAway": 43013,
+        "attendanceTotalHome": 95900
+    }
+}
+```
