@@ -3,6 +3,7 @@
 
 **People are expandable and collapsable - [Link to people dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)**
 
+### Person Dataclass
 <details>
 <summary>id : int  </summary>
 * People id 
