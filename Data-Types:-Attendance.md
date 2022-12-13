@@ -1,8 +1,5 @@
 ## Usage that returns Attendance objects
 
-Class: `Mlb`
-===================
-
 `get_attendance`
 ----------
 
