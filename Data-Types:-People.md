@@ -6,7 +6,7 @@
 ### Person Dataclass
 <details>
 <summary>id : int  </summary>
-- People id 
+People id 
 </details>
 
 <details>
