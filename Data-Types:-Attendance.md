@@ -5,7 +5,7 @@
 
 Description: Returns attendance data based on teamId, leagueId, or leagueListId. Required Parameters (at least one)
 
-**Parameters:**
+**Parameters:** At least one is required
 
 | Name       | Type      | Required | Description                         | Default
 | ---------- | --------- | -------- | ----------------------------------- | -------
