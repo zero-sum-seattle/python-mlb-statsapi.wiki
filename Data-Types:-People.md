@@ -61,3 +61,22 @@ Description: Return list of all people for sport_id
 
 * People id 
 </details>
+<details>
+<summary>link : str </summary>
+* link to people endpoint
+<details>
+
+<details>
+<summary>primaryposition : Position </summary>
+* Person primary position 
+<details>
+
+<details>
+<summary>pitchhand : PitchHand </summary>
+* Person primary position 
+<details>
+
+<details>
+<summary>batside : BatSide </summary>
+* Person's BatSide 
+<details>
