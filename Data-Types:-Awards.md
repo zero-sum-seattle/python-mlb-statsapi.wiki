@@ -52,7 +52,7 @@ Description: Return a list of awards
 <details>
 <summary>team : Team  </summary>
 
-* Team award was to/ Player is from. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/wiki/Data-Types:-Team)
+* Team award was to/ Player is from. Dataclass: [Team](https://github.com/zero-sum-seattle/python-mlb-statsapi/wiki/Data-Types:-Team)
 
 <blockquote>
 
