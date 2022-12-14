@@ -70,6 +70,8 @@ Description: Return all divisons
 <details>
 <summary>league : League  </summary>
 
+* League this division is in. Dataclass: [League](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/leagues/league.py)
+
 <blockquote>
 
 <details>
@@ -91,6 +93,8 @@ Description: Return all divisons
 
 <details>
 <summary>sport : Sport  </summary>
+
+* Sport this divison is in. Dataclass: [Sport](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/sports/sport.py)
 
 <blockquote>
 
