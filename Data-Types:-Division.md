@@ -31,7 +31,110 @@ Description: Return all divisons
 **Attributes are expandable and collapsable - [Link to Division dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/divisions/division.py)**
 
 
-_To be added_
+<details>
+<summary>id : int  </summary>
+
+* id number of the divison 
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* name of the division 
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link of the division 
+</details>
+
+<details>
+<summary>season : str  </summary>
+
+* Current season for the division 
+</details>
+
+<details>
+<summary>nameshort : str  </summary>
+
+* Short name for the division 
+</details>
+
+<details>
+<summary>abbreviation : str  </summary>
+
+* Abbreviation of the divison name 
+</details>
+
+<details>
+<summary>league : League  </summary>
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the league 
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link of the league  
+</details>
+
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>sport : Sport  </summary>
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the sport 
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link of the sport  
+</details>
+
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>haswildcard : bool  </summary>
+
+* If this league has a wildcard 
+</details>
+
+<details>
+<summary>sortorder : int  </summary>
+
+* Sort order 
+</details>
+
+<details>
+<summary>numplayoffteams : int  </summary>
+
+* Number of playoff teams in division 
+</details>
+
+<details>
+<summary>active : bool  </summary>
+
+* Current status of this division 
+</details>
+
 
 
 ## Example output from MLB stats api endpoint
