@@ -4394,21 +4394,404 @@ _To be added_
 
 <blockquote>
 
-startindex : int
-    Starting play index number, indexed with Plays.allPlays
-endindex : int
-    End play index number, indexed with Plays.allPlays
-top : List[int]
-    Play indexes for top of the inning
-bottom : List[int]
-    play indexes for bottom of the inning
-hits : PlayByInningHits
-    Hits for the inning by home and away
+<details>
+<summary>startindex : int </summary>
+
+* Starting play index number, indexed with Plays.allPlays  
+</details>
+
+<details>
+<summary>endindex : int </summary>
+
+* End play index number, indexed with Plays.allPlays  
+</details>
+
+<details>
+<summary>top : List[int] </summary>
+
+* Play indexes for top of the inning  
+</details>
+
+<details>
+<summary>bottom : List[int] </summary>
+
+* play indexes for bottom of the inning  
+</details>
+
+<details>
+<summary>hits : PlayByInningHits </summary>
+
+* Hits for the inning by home and away. Dataclass: [PlayByInningHits](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/playbyinning/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>home : List[HitsByTeam] </summary>
+
+* Home team hits. Dataclass: [HitsByTeam](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/playbyinning/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>team : Team </summary>
+
+* This team. Dataclass: [Team](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/teams/team.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the team  
+</details>
+
+<details>
+<summary>name : str </summary>
+
+* name of the team  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* The API link for the team  
+</details>
+
+<details>
+<summary>springleague : League </summary>
+
+* The spring league of the team. Dataclass: [League](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/leagues/league.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the league  
+</details>
+
+<details>
+<summary>name : str </summary>
+
+* name of the league  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* link of the league  
+</details>
+
+<details>
+<summary>abbreviation : str </summary>
+
+* abbreviation the league  
+</details>
 
 </blockquote>
 
 </details>
 
+<details>
+<summary>allstarstatus : str </summary>
+
+* The all status status of the team  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>inning : int </summary>
+
+* This inning number  
+</details>
+
+<details>
+<summary>pitcher : Person </summary>
+
+* The pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>batter : Person </summary>
+
+* The batter. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>coordinates : HitsByTeamHitCoordinates </summary>
+
+* Hit coordinates. Dataclass: [HitCoordinates](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/playbyinning/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>x : float </summary>
+
+* X coordinate for hit  
+</details>
+
+<details>
+<summary>y : float </summary>
+
+* Y coordinate for hit  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>type : str </summary>
+
+* Type  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* description  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>away : List[HitsByTeam] </summary>
+
+* Away team hits. Dataclass: [HitsByTeam](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/playbyinning/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>team : Team </summary>
+
+* This team. Dataclass: [Team](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/teams/team.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the team  
+</details>
+
+<details>
+<summary>name : str </summary>
+
+* name of the team  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* The API link for the team  
+</details>
+
+<details>
+<summary>springleague : League </summary>
+
+* The spring league of the team. Dataclass: [League](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/leagues/league.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the league  
+</details>
+
+<details>
+<summary>name : str </summary>
+
+* name of the league  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* link of the league  
+</details>
+
+<details>
+<summary>abbreviation : str </summary>
+
+* abbreviation the league  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>allstarstatus : str </summary>
+
+* The all status status of the team  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>inning : int </summary>
+
+* This inning number  
+</details>
+
+<details>
+<summary>pitcher : Person </summary>
+
+* The pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>batter : Person </summary>
+
+* The batter. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>coordinates : HitsByTeamHitCoordinates </summary>
+
+* Hit coordinates. Dataclass: [HitCoordinates](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/playbyinning/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>x : float </summary>
+
+* X coordinate for hit  
+</details>
+
+<details>
+<summary>y : float </summary>
+
+* Y coordinate for hit  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>type : str </summary>
+
+* Type  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* description  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
 
 </blockquote>
 
@@ -4417,27 +4800,1792 @@ hits : PlayByInningHits
 <details>
 <summary>linescore : Linescore  </summary>
 
-* This games linescore  
+* This games linescore. Dataclass: [Linescore](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/linescore/linescore.py)
+
+<blockquote>
+
+<details>
+<summary>currentinning : int  </summary>
+
+* The games current inning
+</details>
+
+<details>
+<summary>currentinningordinal : str  </summary>
+
+* This innings ordinal
+</details>
+
+<details>
+<summary>inningstate : str  </summary>
+
+* What state this inning is in
+</details>
+
+<details>
+<summary>inninghalf : str  </summary>
+
+* WHich half of the inning are we in
+</details>
+
+<details>
+<summary>istopinning : bool  </summary>
+
+* Is this the top of the inning
+</details>
+
+<details>
+<summary>scheduledinnings : int  </summary>
+
+* How many innings are scheduled for this game
+</details>
+
+<details>
+<summary>innings : List[LinescoreInning]  </summary>
+
+* Data on each inning. Dataclass: [LinescoreInning](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/linescore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>num : int  </summary>
+
+* Inning number
+</details>
+
+<details>
+<summary>ordinalnum : str  </summary>
+
+* Inning ordinal
+</details>
+
+<details>
+<summary>home : LinescoreTeamScoreing  </summary>
+
+* Home team inning info. Dataclass: [LinescoreTeamScoreing](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/linescore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>hits : int  </summary>
+
+* Team hits for this inning
+</details>
+
+<details>
+<summary>errors : int  </summary>
+
+* Team errors for this inning
+</details>
+
+<details>
+<summary>leftonbase : int  </summary>
+
+* Player left on base for this inning
+</details>
+
+<details>
+<summary>runs : int  </summary>
+
+* Team runs for this inning
+</details>
+
+<details>
+<summary>iswinner : bool  </summary>
+
+* If team is winner
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>away : LinescoreTeamScoreing  </summary>
+
+* Away team inning info. Dataclass: [LinescoreTeamScoreing](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/linescore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>hits : int  </summary>
+
+* Team hits for this inning
+</details>
+
+<details>
+<summary>errors : int  </summary>
+
+* Team errors for this inning
+</details>
+
+<details>
+<summary>leftonbase : int  </summary>
+
+* Player left on base for this inning
+</details>
+
+<details>
+<summary>runs : int  </summary>
+
+* Team runs for this inning
+</details>
+
+<details>
+<summary>iswinner : bool  </summary>
+
+* If team is winner
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>teams : LinescoreTeams  </summary>
+
+* Line score data on our teams. Dataclas: [LinescoreTeams](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/linescore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>home : LinescoreTeamScoreing  </summary>
+
+* Home team current inning info
+
+<blockquote>
+
+<details>
+<summary>hits : int  </summary>
+
+* Team hits for this inning
+</details>
+
+<details>
+<summary>errors : int  </summary>
+
+* Team errors for this inning
+</details>
+
+<details>
+<summary>leftonbase : int  </summary>
+
+* Player left on base for this inning
+</details>
+
+<details>
+<summary>runs : int  </summary>
+
+* Team runs for this inning
+</details>
+
+<details>
+<summary>iswinner : bool  </summary>
+
+* If team is winner
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>away : LinescoreTeamScoreing  </summary>
+
+* Away team current inning info
+
+<blockquote>
+
+<details>
+<summary>hits : int  </summary>
+
+* Team hits for this inning
+</details>
+
+<details>
+<summary>errors : int  </summary>
+
+* Team errors for this inning
+</details>
+
+<details>
+<summary>leftonbase : int  </summary>
+
+* Player left on base for this inning
+</details>
+
+<details>
+<summary>runs : int  </summary>
+
+* Team runs for this inning
+</details>
+
+<details>
+<summary>iswinner : bool  </summary>
+
+* If team is winner
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>defense : LinescoreDefense  </summary>
+
+* Current defense. Dataclass: [LinescoreDefense](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/linescore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>pitcher : Person  </summary>
+
+* Current pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>catcher : Person  </summary>
+
+* Current catcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>first : Person  </summary>
+
+* Current first. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>second : Person  </summary>
+
+* Current second. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>third : Person  </summary>
+
+* Current third. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>shortstop : Person  </summary>
+
+* Current shortstop. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>left : Person  </summary>
+
+* Current left. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>center : Person  </summary>
+
+* Current center. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>right : Person  </summary>
+
+* Current right. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>batter : Person  </summary>
+
+* The next batter when this team switches to offense. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>ondeck : Person  </summary>
+
+* The next ondeck batter when this team switches to offense. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>inhole : Person  </summary>
+
+* The next inHole batter when this team switches to offense. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>battingorder : int  </summary>
+
+* Number this team is in the batting order
+</details>
+
+<details>
+<summary>team : Team  </summary>
+
+* The team that is playing defense currently. Dataclass: [Team](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/teams/team.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the team
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* name of the team
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* The API link for the team
+</details>
+
+</blockquote>
+
+</details>
+
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>offense : LinescoreOffense  </summary>
+
+* Current offense. Dataclass: [LinescoreOffense](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/linescore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>batter : Person  </summary>
+
+* Current batter. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>ondeck : Person  </summary>
+
+* Current on deck batter. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>inhole : Person  </summary>
+
+* Current in the hole batter. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitcher : Person  </summary>
+
+* Who is this teams pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>battingorder : int  </summary>
+
+* Number in the batting order
+</details>
+
+<details>
+<summary>team : Team  </summary>
+
+* The team currently on offense. Dataclass: [Team](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/teams/team.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the team
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* name of the team
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* The API link for the team
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>balls : int  </summary>
+
+* current count balls
+</details>
+
+<details>
+<summary>strikes : int  </summary>
+
+* current count strikes
+</details>
+
+<details>
+<summary>outs : int  </summary>
+
+* current count outs
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>boxscore : BoxScore  </summary>
 
-* This games boxscore  
+* This games boxscore. Dataclass: [BoxScore](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/boxscore.py)
+
+<blockquote>
+
+<details>
+<summary>teams : BoxScoreTeams  </summary>
+
+* Box score data for each team. Dataclass: [BoxScoreTeams](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>home : BoxScoreTeam  </summary>
+
+* Home team boxscore information. Dataclass: [BoxScoreTeam](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>team : Team  </summary>
+
+* This team. Dataclass: [Team](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/teams/team.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the team
 </details>
 
 <details>
-<summary>leaders : LiveDataLeaders  </summary>
+<summary>name : str  </summary>
 
-* The data leaders for this game  
+* name of the team
 </details>
 
 <details>
-<summary>decisions : LiveDataDecisions = None  </summary>
+<summary>link : str  </summary>
 
-* Decisions for this game, Ie a winner or a loosers  
+* The API link for the team
 </details>
 
+<details>
+<summary>springleague : League  </summary>
+
+* The spring league of the team. Dataclass: [League](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/leagues/league.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the league
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* name of the league
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link of the league
+</details>
+
+<details>
+<summary>abbreviation : str  </summary>
+
+* abbreviation the league
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>allstarstatus : str  </summary>
+
+* The all status status of the team
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>teamstats : Dict  </summary>
+
+* Team stats.
+</details>
+
+<details>
+<summary>players : Dict  </summary>
+
+* Players on team.   
+* Access Key Format: ID+'player_id' : Person   
+
+<blockquote>
+
+<details>
+<summary> Dict object accessed with Player_id.   ex. players[ID623457]</summary>
+
+* Returned Person
+
+<blockquote>
+
+<details>
+<summary>person : Person  </summary>
+
+* The person object. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person.
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person.
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Api access link for person.
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>jerseynumber : str  </summary>
+
+* The person's jersey number.
+</details>
+
+<details>
+<summary>position : Position  </summary>
+
+* The person's position. Dataclass: [Position](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>code: str  </summary>
+
+* code number of the Position
+</details>
+
+<details>
+<summary>name: str  </summary>
+
+* the name of the Position
+</details>
+
+<details>
+<summary>type: str  </summary>
+
+* the type of the Position
+</details>
+
+<details>
+<summary>abbreviation: str  </summary>
+
+* the abbreviation of the Position
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>status : CodeDesc  </summary>
+
+* The person's status. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code to reference the persons status
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the status
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>parentteamid : int  </summary>
+
+* The ID of the person's parent team.
+</details>
+
+<details>
+<summary>stats : dict  </summary>
+
+* A dictionary of the person's stats.
+</details>
+
+<details>
+<summary>seasonstats : dict  </summary>
+
+* A dictionary of the person's season stats.
+</details>
+
+<details>
+<summary>gameStatus : GameStatus  </summary>
+
+* The person's game status. Dataclass: [GameStatus](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>iscurrentbatter : bool  </summary>
+
+* Whether the player is the current batter.
+</details>
+
+<details>
+<summary>iscurrentpitcher : bool  </summary>
+
+* Whether the player is the current pitcher.
+</details>
+
+<details>
+<summary>isonbench : bool  </summary>
+
+* Whether the player is on the bench.
+</details>
+
+<details>
+<summary>issubstitute : bool  </summary>
+
+* Whether the player is a substitute.
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>battingorder : int  </summary>
+
+* The persons place in the batting order if avaliable.
+</details>
+
+<details>
+<summary>allpositions : List[Position]  </summary>
+
+* All of the person's positions if avaliable. Dataclass: [Position](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>code: str  </summary>
+
+* code number of the Position
+</details>
+
+<details>
+<summary>name: str  </summary>
+
+* the name of the Position
+</details>
+
+<details>
+<summary>type: str  </summary>
+
+* the type of the Position
+</details>
+
+<details>
+<summary>abbreviation: str  </summary>
+
+* the abbreviation of the Position
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>batters : List[int]  </summary>
+
+* List of batters playerid for this team
+</details>
+
+<details>
+<summary>pitchers : List[int]  </summary>
+
+* List of pitcher playerid for this team
+</details>
+
+<details>
+<summary>bench : List[int]  </summary>
+
+* List of bench playerid for this team
+</details>
+
+<details>
+<summary>bullpen : List[int]  </summary>
+
+* Bullpen list of playerid
+</details>
+
+<details>
+<summary>battingorder : List[int]  </summary>
+
+* Batting order for this team as a list of playerid
+</details>
+
+<details>
+<summary>info : List[BoxScoreTeamInfo]  </summary>
+
+* Batting and fielding info for team. Dataclass: [BoxScoreTeamInfo](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>title : str  </summary>
+
+* Type of information
+</details>
+
+<details>
+<summary>fieldlist : List[BoxScoreVL]  </summary>
+
+* List holding the info for this info type. Dataclass: [BoxScoreVL](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>label : str  </summary>
+
+* The label for this peice of info
+</details>
+
+<details>
+<summary>value : str  </summary>
+
+* The info associated with this label
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>note : List[str]  </summary>
+
+* Team notes
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>away : BoxScoreTeam  </summary>
+
+* Away team boxscore information. Dataclass: [BoxScoreTeam](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>team : Team  </summary>
+
+* This team. Dataclass: [Team](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/teams/team.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the team
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* name of the team
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* The API link for the team
+</details>
+
+<details>
+<summary>springleague : League  </summary>
+
+* The spring league of the team. Dataclass: [League](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/leagues/league.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the league
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* name of the league
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* link of the league
+</details>
+
+<details>
+<summary>abbreviation : str  </summary>
+
+* abbreviation the league
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>allstarstatus : str  </summary>
+
+* The all status status of the team
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>teamstats : Dict  </summary>
+
+* Team stats.
+</details>
+
+<details>
+<summary>players : Dict  </summary>
+
+* Players on team.   
+* Access Key Format: ID+'player_id' : Person   
+
+<blockquote>
+
+<details>
+<summary> Dict object accessed with Player_id.   ex. players[ID623457]</summary>
+
+* Returned Person
+
+<blockquote>
+
+<details>
+<summary>person : Person  </summary>
+
+* The person object. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person.
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person.
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Api access link for person.
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>jerseynumber : str  </summary>
+
+* The person's jersey number.
+</details>
+
+<details>
+<summary>position : Position  </summary>
+
+* The person's position. Dataclass: [Position](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>code: str  </summary>
+
+* code number of the Position
+</details>
+
+<details>
+<summary>name: str  </summary>
+
+* the name of the Position
+</details>
+
+<details>
+<summary>type: str  </summary>
+
+* the type of the Position
+</details>
+
+<details>
+<summary>abbreviation: str  </summary>
+
+* the abbreviation of the Position
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>status : CodeDesc  </summary>
+
+* The person's status. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code to reference the persons status
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the status
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>parentteamid : int  </summary>
+
+* The ID of the person's parent team.
+</details>
+
+<details>
+<summary>stats : dict  </summary>
+
+* A dictionary of the person's stats.
+</details>
+
+<details>
+<summary>seasonstats : dict  </summary>
+
+* A dictionary of the person's season stats.
+</details>
+
+<details>
+<summary>gameStatus : GameStatus  </summary>
+
+* The person's game status. Dataclass: [GameStatus](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>iscurrentbatter : bool  </summary>
+
+* Whether the player is the current batter.
+</details>
+
+<details>
+<summary>iscurrentpitcher : bool  </summary>
+
+* Whether the player is the current pitcher.
+</details>
+
+<details>
+<summary>isonbench : bool  </summary>
+
+* Whether the player is on the bench.
+</details>
+
+<details>
+<summary>issubstitute : bool  </summary>
+
+* Whether the player is a substitute.
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>battingorder : int  </summary>
+
+* The persons place in the batting order if avaliable.
+</details>
+
+<details>
+<summary>allpositions : List[Position]  </summary>
+
+* All of the person's positions if avaliable. Dataclass: [Position](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>code: str  </summary>
+
+* code number of the Position
+</details>
+
+<details>
+<summary>name: str  </summary>
+
+* the name of the Position
+</details>
+
+<details>
+<summary>type: str  </summary>
+
+* the type of the Position
+</details>
+
+<details>
+<summary>abbreviation: str  </summary>
+
+* the abbreviation of the Position
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>batters : List[int]  </summary>
+
+* List of batters playerid for this team
+</details>
+
+<details>
+<summary>pitchers : List[int]  </summary>
+
+* List of pitcher playerid for this team
+</details>
+
+<details>
+<summary>bench : List[int]  </summary>
+
+* List of bench playerid for this team
+</details>
+
+<details>
+<summary>bullpen : List[int]  </summary>
+
+* Bullpen list of playerid
+</details>
+
+<details>
+<summary>battingorder : List[int]  </summary>
+
+* Batting order for this team as a list of playerid
+</details>
+
+<details>
+<summary>info : List[BoxScoreTeamInfo]  </summary>
+
+* Batting and fielding info for team. Dataclass: [BoxScoreTeamInfo](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>title : str  </summary>
+
+* Type of information
+</details>
+
+<details>
+<summary>fieldlist : List[BoxScoreVL]  </summary>
+
+* List holding the info for this info type. Dataclass: [BoxScoreVL](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>label : str  </summary>
+
+* The label for this peice of info
+</details>
+
+<details>
+<summary>value : str  </summary>
+
+* The info associated with this label
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>note : List[str]  </summary>
+
+* Team notes
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>officials : List[BoxScoreOffical]  </summary>
+
+* The officials for this game. Dataclass: [BoxScoreOffical](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>official : Person  </summary>
+
+* The official person. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Api link for person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>officialtype : str  </summary>
+
+* What type of official this person is
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>info : List[BoxScoreVL]  </summary>
+
+* Box score information. Dataclass: [BoxScoreVL](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/boxscore/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>label : str  </summary>
+
+* The label for this peice of info
+</details>
+
+<details>
+<summary>value : str  </summary>
+
+* The info associated with this label
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitchingnotes : List[str]  </summary>
+
+* Pitching notes for this game
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>leaders : GameLeaders  </summary>
+
+* The data leaders for this game. Dataclass: [GameLeaders](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>hitdistance : dict  </summary>
+
+* hit distance
+</details>
+
+<details>
+<summary>hitspeed : dict  </summary>
+
+* hit speed
+</details>
+
+<details>
+<summary>pitchspeed : dict  </summary>
+
+* pitch speed
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>decisions : GameDecisions </summary>
+
+* Decisions for this game, Ie a winner or a loser. Dataclass: [GameDecisions](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>winner : Person  </summary>
+
+* The winning Pitcher person. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Api link for person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>loser : Person  </summary>
+
+* The loosing Pitcher person. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Api link for person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>Save : Person  </summary>
+
+* The Saving Pitcher person if avaliable. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Api link for person
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
 
 </blockquote>
 
