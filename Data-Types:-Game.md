@@ -4390,7 +4390,23 @@ _To be added_
 <details>
 <summary>playsbyinning : List[PlayByInning] </summary>
 
-* Plays by inning  
+* Plays by inning. Dataclass: [PlayByInning](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/playbyinning/playbyinning.py)
+
+<blockquote>
+
+startindex : int
+    Starting play index number, indexed with Plays.allPlays
+endindex : int
+    End play index number, indexed with Plays.allPlays
+top : List[int]
+    Play indexes for top of the inning
+bottom : List[int]
+    play indexes for bottom of the inning
+hits : PlayByInningHits
+    Hits for the inning by home and away
+
+</blockquote>
+
 </details>
 
 
