@@ -1283,39 +1283,418 @@ _To be added_
 </details>
 
 <details>
-<summary>venue : GameVenue  </summary>
+<summary>venue : Venue  </summary>
 
-* Venue information for this game  
+* Venue information for this game. Dataclass: [Venue](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/venues/venue.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id for this venue  
+</details>
+
+<details>
+<summary>name : str  </summary>
+
+* Name for this venue  
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Link to venues endpoint  
+</details>
+
+<details>
+<summary>location : Location  </summary>
+
+* Location for this venue. Dataclass: [Location](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/venues/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>address1 : str  </summary>
+
+* Venues first address line  
+</details>
+
+<details>
+<summary>address2 : str  </summary>
+
+* Venues second address line  
+</details>
+
+<details>
+<summary>city : str  </summary>
+
+* City the venue is in  
+</details>
+
+<details>
+<summary>state : str  </summary>
+
+* The State the venue is in  
+</details>
+
+<details>
+<summary>stateAbbrev : str  </summary>
+
+* The staes abbreviation  
+</details>
+
+<details>
+<summary>postalCode : str  </summary>
+
+* Postal code for this venue  
+</details>
+
+<details>
+<summary>defaultCoordinates : VenueDefaultCoordinates  </summary>
+
+* Long and lat for this venues location. Dataclass: [VenueDefaultCoordinates](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/venues/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>latitude : float </summary>
+
+* The latatude coordinate for this venue  
+</details>
+
+<details>
+<summary>longitude : float </summary>
+
+* The longitude coordinate for this venue  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>country : str  </summary>
+
+* What country this venue is in  
+</details>
+
+<details>
+<summary>phone : str  </summary>
+
+* Phone number for this venue  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>timezone : TimeZone  </summary>
+
+* Timezone for this venue. Dataclass: [VenueTimeZone](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/venues/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>id : str  </summary>
+
+* id string for a venues timezone  
+</details>
+
+<details>
+<summary>offset : int  </summary>
+
+* The offset for this timezone from  
+</details>
+
+<details>
+<summary>tz : str  </summary>
+
+* Timezone string  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>fieldinfo :  FieldInfo  </summary>
+
+* Info on this venue's field. Dataclass: [FieldInfo](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/venues/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>capacity : int  </summary>
+
+* Capacity for this venue  
+</details>
+
+<details>
+<summary>turfType : str  </summary>
+
+* The type of turf in this venue  
+</details>
+
+<details>
+<summary>roofType : str  </summary>
+
+* What kind of roof for this venue  
+</details>
+
+<details>
+<summary>leftLine : int  </summary>
+
+* Distance down the left line  
+</details>
+
+<details>
+<summary>left : int  </summary>
+
+* Distance to left  
+</details>
+
+<details>
+<summary>leftCenter : int  </summary>
+
+* Distance to left center  
+</details>
+
+<details>
+<summary>center : int  </summary>
+
+* Distance to center  
+</details>
+
+<details>
+<summary>rightCenter : int  </summary>
+
+* Distance to right center  
+</details>
+
+<details>
+<summary>right : int  </summary>
+
+* Distance to right  
+</details>
+
+<details>
+<summary>rightLine : int  </summary>
+
+* Distance to right line  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>active : bool  </summary>
+
+* Is this field currently active  
+</details>
+
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>officialvenue : Venue  </summary>
 
-* The official venue for this game  
+* The official venue for this game. Dataclass: [Venue](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/venues/venue.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id for this venue  
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Link to venues endpoint  
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>weather : GameWeather  </summary>
 
-* The weather for this game.  
+* The weather for this game. Dataclass: [GameWeather](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/gamedata/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>condition : str  </summary>
+
+* The weather condition  
+</details>
+
+<details>
+<summary>temp : str  </summary>
+
+* The temperature in F  
+</details>
+
+<details>
+<summary>wind : str  </summary>
+
+* The wind in MPH and the direction  
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>gameinfo : GameInfo  </summary>
 
-* information on this game  
+* information on this game. Dataclass: [GameInfo](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/gamedata/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>attendance : int  </summary>
+
+* The attendance for this game  
+</details>
+
+<details>
+<summary>firstpitch : str  </summary>
+
+* The time of the first pitch  
+</details>
+
+<details>
+<summary>gamedurationminutes : int  </summary>
+
+* The duration of the game in minutes  
+</details>
+
+<details>
+<summary>delaydurationminutes : int  </summary>
+
+* The length of delay for the game in minutes  
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>review : GameReview  </summary>
 
-* Game review info and team challenges  
+* Game review info and team challenges. Dataclass: [GameReview](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/gamedata/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>haschallenges : bool  </summary>
+
+* If their are challenges  
+</details>
+
+<details>
+<summary>away : ReviewInfo  </summary>
+
+* Away team review info. Dataclass: [ReviewInfo](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/gamedata/attributes.py)  
+
+<blockquote>
+
+<details>
+<summary>used : int  </summary>
+
+* How many challenges used  
+</details>
+
+<details>
+<summary>remaining : int  </summary>
+
+* How many challenges are remaining  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>home : ReviewInfo  </summary>
+
+* Home team review info. Dataclass: [ReviewInfo](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/gamedata/attributes.py)    
+
+<blockquote>
+
+<details>
+<summary>used : int  </summary>
+
+* How many challenges used  
+</details>
+
+<details>
+<summary>remaining : int  </summary>
+
+* How many challenges are remaining  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>flags : GameFlags  </summary>
 
-* Flag bools for this game  
+* Flag bools for this game. Dataclass: [GameFlags](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/gamedata/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>nohitter : bool  </summary>
+
+* If there is a no hitter in this game  
+</details>
+
+<details>
+<summary>perfectgame :  bool  </summary>
+
+* If there this game is a perfect game  
+</details>
+
+<details>
+<summary>awayteamnohitter : bool  </summary>
+
+* If the away team has a no hitter  
+</details>
+
+<details>
+<summary>awayteamperfectgame : bool  </summary>
+
+* If the away team has a perfect game  
+</details>
+
+<details>
+<summary>hometeamnohitter : bool  </summary>
+
+* If the home team has a no hitter  
+</details>
+
+<details>
+<summary>hometeamperfectgame : bool  </summary>
+
+* If the home team has a perfect game  
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
@@ -1327,19 +1706,128 @@ _To be added_
 <details>
 <summary>probablepitchers : GameProbablePitchers  </summary>
 
-* Home and away probable pitchers for this game  
+* Home and away probable pitchers for this game. Dataclass: [GameProbablePitchers](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/gamedata/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>home : Person  </summary>
+
+* Home team probable pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>away : Person  </summary>
+
+* Away team probable pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>officialscorer : Person  </summary>
 
-* The official scorer for this game  
+* The official scorer for this game. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
 <summary>primarydatacaster : Person  </summary>
 
-* The official dataCaster for this game  
+* The official dataCaster for this game. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int  </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str  </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str  </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+  
 </details>
 
 
