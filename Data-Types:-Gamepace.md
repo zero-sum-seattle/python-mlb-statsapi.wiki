@@ -7,6 +7,8 @@ _To be added_
 **Attributes are expandable and collapsable - [Link to Gamepace dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/gamepace/gamepace.py)**
 
 
+<blockquote>
+
 <details>
 <summary>teams : List[Gamepacedata]  </summary>
 
@@ -1162,6 +1164,7 @@ _To be added_
 
 </details>
 
+</blockquote>
 
 
 ## Example output from MLB stats api endpoint
