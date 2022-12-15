@@ -30,6 +30,7 @@ Description: Returns a draft object for year_id
 
 **Attributes are expandable and collapsable - [Link to Draft(Round) dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/drafts/rounds.py)**
 
+<blockquote>
 
 <details>
 <summary>round : str  </summary>
@@ -290,10 +291,11 @@ Description: Returns a draft object for year_id
 * The year in which the draft took place.  
 </details>
 
-
 </blockquote>
 
 </details>
+
+</blockquote>
 
 
 
