@@ -25,6 +25,8 @@ Description: Return a list of awards
 
 **Attributes are expandable and collapsable - [Link to award dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/awards/attributes.py)**
 
+<blockquote>
+
 <details>
 <summary>id : str  </summary>
 
@@ -143,6 +145,7 @@ Description: Return a list of awards
 * Any notes associated with award 
 </details>
 
+</blockquote>
 
 
 ## Example output from MLB stats api endpoint
