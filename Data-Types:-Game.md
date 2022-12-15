@@ -6,6 +6,7 @@ _To be added_
 
 **Attributes are expandable and collapsable - [Link to Game dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/game.py)**
 
+<blockquote>
 
 <details>
 <summary>gamepk : int  </summary>
@@ -6591,6 +6592,7 @@ _To be added_
 
 </details>
 
+</blockquote>
 
 
 ## Example output from MLB stats api endpoint
