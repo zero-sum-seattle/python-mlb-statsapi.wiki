@@ -31,6 +31,8 @@ Description: Return all divisons
 **Attributes are expandable and collapsable - [Link to Division dataclass](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/divisions/division.py)**
 
 
+<blockquote>
+
 <details>
 <summary>id : int  </summary>
 
@@ -139,6 +141,7 @@ Description: Return all divisons
 * Current status of this division 
 </details>
 
+</blockquote>
 
 
 ## Example output from MLB stats api endpoint
