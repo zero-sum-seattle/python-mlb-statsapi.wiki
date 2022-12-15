@@ -1827,7 +1827,7 @@ _To be added_
 </details>
 
 </blockquote>
-  
+
 </details>
 
 
@@ -1838,7 +1838,2593 @@ _To be added_
 <details>
 <summary>livedata : LiveData  </summary>
 
-* liveData of this game  
+* liveData of this game. Dataclass: [LiveData](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/livedata.py)
+
+<blockquote>
+
+<details>
+<summary>plays : Plays  </summary>
+
+* Has the plays for this game. Dataclass: [Plays](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/plays.py)  
+
+<blockquote>
+
+<details>
+<summary>allplays : List[Play] </summary>
+
+* All the plays in this game. Dataclass: [Play](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/play.py)
+
+<blockquote>
+
+<details>
+<summary>result : PlayResult </summary>
+
+* Play result. Dataclass: [PlayResult](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>type : str </summary>
+
+* Play result type  
+</details>
+
+<details>
+<summary>event : str </summary>
+
+* Play event  
+</details>
+
+<details>
+<summary>eventtype : str </summary>
+
+* Event type  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* Event description  
+</details>
+
+<details>
+<summary>rbi : int </summary>
+
+* Number of RBI's  
+</details>
+
+<details>
+<summary>awayscore : int </summary>
+
+* Score for away team  
+</details>
+
+<details>
+<summary>homescore : int </summary>
+
+* Score for home team  
+</details>
+
+<details>
+<summary>isout : bool </summary>
+
+* If the play was an out  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>about : PlayAbout </summary>
+
+* Information about this play. Dataclass: [PlayAbout](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>atbatindex : int </summary>
+
+* Current at bat index  
+</details>
+
+<details>
+<summary>halfinning : str </summary>
+
+* What side of the inning  
+</details>
+
+<details>
+<summary>istopinning : bool </summary>
+
+* Is this inning the top of the inning  
+</details>
+
+<details>
+<summary>inning : int </summary>
+
+* What number of inning we are in  
+</details>
+
+<details>
+<summary>starttime : str </summary>
+
+* The start time for this play  
+</details>
+
+<details>
+<summary>endtime : str </summary>
+
+* The end time for this play  
+</details>
+
+<details>
+<summary>iscomplete : bool </summary>
+
+* Is this play complete  
+</details>
+
+<details>
+<summary>isscoringplay : bool </summary>
+
+* is this play a scoring play  
+</details>
+
+<details>
+<summary>hasreview : bool </summary>
+
+* Dose this play have a review  
+</details>
+
+<details>
+<summary>hasout : bool </summary>
+
+* Does this play have a out  
+</details>
+
+<details>
+<summary>captivatingindex : int </summary>
+
+* What is the captivating index for this play  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>count : PlayCount </summary>
+
+* This plays count. Dataclass: [PlayCount](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>balls : int </summary>
+
+* Number of balls  
+</details>
+
+<details>
+<summary>strikes : int </summary>
+
+* Strike count  
+</details>
+
+<details>
+<summary>outs : int </summary>
+
+* Number of outs  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>matchup : PlayMatchup </summary>
+
+* This plays matchup. Dataclass: [PlayMatchup](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/matchup/matchup.py)
+
+<blockquote>
+
+<details>
+<summary>batter : Person </summary>
+
+* Matchup batter. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* Id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* Full_name of the person  
+</details>
+
+<details>
+<summary>link: str </summary>
+
+* Persons link  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>batside : CodeDesc </summary>
+
+* batters batside. [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* Code to reference batside  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* Description of the batside  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitcher : Person </summary>
+
+* Matchup pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* Id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* Full_name of the person  
+</details>
+
+<details>
+<summary>link: str </summary>
+
+* Persons link  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitchhand : PlayMatchupSide </summary>
+
+* Pitchers side. [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* Code to reference pitchside  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* Description of the pitchside  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>batterhotcoldzones : List </summary>
+
+* Batter hot and cold zones  
+</details>
+
+<details>
+<summary>pitcherhotcoldzones : List </summary>
+
+* Pitcher hot and cold zones  
+</details>
+
+<details>
+<summary>splits : PlayMatchupSplits </summary>
+
+* PlayMatchupSplits. Dataclass: [PlayMatchupSplits](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/matchup/attributes.py)  
+
+<blockquote>
+
+<details>
+<summary>batter : str </summary>
+
+* Batter play split  
+</details>
+
+<details>
+<summary>pitcher : str </summary>
+
+* Pitcher  play split  
+</details>
+
+<details>
+<summary>menonbase : str </summary>
+
+* Menonbase play split  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+
+</details>
+
+<details>
+<summary>pitchindex : List[int] </summary>
+
+* Pitch index for this play, indexing playEvents  
+</details>
+
+<details>
+<summary>actionindex : List[int] </summary>
+
+* Action index for this play, indexing playEvents  
+</details>
+
+<details>
+<summary>runnerindex : List[int] </summary>
+
+* Runner index for this play, indexing runners  
+</details>
+
+<details>
+<summary>runners : List[PlayRunner] </summary>
+
+* Runners. Dataclass: [PlayRunner](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/playrunner.py)
+
+<blockquote>
+
+<details>
+<summary>movement: RunnerMovement </summary>
+
+* Runner movements. Dataclass: [RunnerMovement](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/attributes.py) 
+
+<blockquote>
+
+<details>
+<summary>isout: bool </summary>
+
+* Was the running movement an out  
+</details>
+
+<details>
+<summary>outnumber: int </summary>
+
+* What is the outnumber  
+</details>
+
+<details>
+<summary>originbase: str </summary>
+
+* Original base  
+</details>
+
+<details>
+<summary>start: str </summary>
+
+* What base the runner started from  
+</details>
+
+<details>
+<summary>end: str </summary>
+
+* What base the runner ended at  
+</details>
+
+<details>
+<summary>outbase: str </summary>
+
+* Base runner was made out  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>details: RunnerDetails </summary>
+
+* Runner details. Dataclass: [RunnerDetails](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/attributes.py)  
+
+<blockquote>
+
+<details>
+<summary>event: str </summary>
+
+* Runner event  
+</details>
+
+<details>
+<summary>eventtype: str </summary>
+
+* Runner event type  
+</details>
+
+<details>
+<summary>runner: Person </summary>
+
+* Who the runner is. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>isscoringevent:  bool </summary>
+
+* Was this a scoring events  
+</details>
+
+<details>
+<summary>rbi: bool </summary>
+
+* Was this a rbi  
+</details>
+
+<details>
+<summary>earned: bool </summary>
+
+* Was it earned  
+</details>
+
+<details>
+<summary>teamunearned: bool </summary>
+
+* Was it unearned  
+</details>
+
+<details>
+<summary>playindex: int </summary>
+
+* Play index  
+</details>
+
+<details>
+<summary>movementreason: str </summary>
+
+* Reason for the movement  
+</details>
+
+<details>
+<summary>responsiblepitcher: Person </summary>
+
+* Who was the responsible pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>credits: List[RunnerCredits] </summary>
+
+* Runner credits. Dataclass: [RunnerCredits](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>player: Person </summary>
+
+* The player. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>position: RunnerCreditsPosition </summary>
+
+* The position. Dataclass: [RunnerCreditsPosition](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>code: str </summary>
+
+* code number of the Position  
+</details>
+
+<details>
+<summary>name: str </summary>
+
+* the name of the Position  
+</details>
+
+<details>
+<summary>type: str </summary>
+
+* the type of the Position  
+</details>
+
+<details>
+<summary>abbreviation: str </summary>
+
+* the abbreviation of the Position  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>credit: str </summary>
+
+* The credit  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>playevents : List[PlayEvent] </summary>
+
+* Play events. Dataclass: [PlayEvent](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playevent/playevent.py)
+
+<blockquote>
+
+<details>
+<summary>details : PlayDetails </summary>
+
+* Event details. Dataclass: [PlayDetails](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>call : CodeDesc </summary>
+
+* play call code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the call  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the call  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* description of the play  
+</details>
+
+<details>
+<summary>event : str </summary>
+
+* type of event  
+</details>
+
+<details>
+<summary>eventtype : str </summary>
+
+* type of event  
+</details>
+
+<details>
+<summary>isinplay : bool </summary>
+
+* is the ball in play true or false  
+</details>
+
+<details>
+<summary>isstrike : bool </summary>
+
+* is the ball a strike true or false  
+</details>
+
+<details>
+<summary>isball : bool </summary>
+
+* is it a ball true or false  
+</details>
+
+<details>
+<summary>isbasehit : bool </summary>
+
+* is the event a base hit true or false  
+</details>
+
+<details>
+<summary>isatbat : bool </summary>
+
+* is the event at bat true or false  
+</details>
+
+<details>
+<summary>isplateappearance : bool </summary>
+
+* is the event a at play appears true or false  
+</details>
+
+<details>
+<summary>type : CodeDesc </summary>
+
+* type of pitch code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the type  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the type  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>batside : CodeDesc </summary>
+
+* bat side code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the batside  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the batside  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>pitchhand : CodeDesc </summary>
+
+* pitch hand code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the pitchhand  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the pitchhand  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>fromcatcher : bool </summary>
+
+* From catcher  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>index : int </summary>
+
+* Event index  
+</details>
+
+<details>
+<summary>starttime : str </summary>
+
+* Event start time  
+</details>
+
+<details>
+<summary>endtime : str </summary>
+
+* Event end time  
+</details>
+
+<details>
+<summary>ispitch : bool </summary>
+
+* Is this event a pitch  
+</details>
+
+<details>
+<summary>type : str </summary>
+
+* Type  
+</details>
+
+<details>
+<summary>playid : str </summary>
+
+* Unique play id ?  
+</details>
+
+<details>
+<summary>pitchnumber : int </summary>
+
+* Pitch number  
+</details>
+
+<details>
+<summary>actionplayid : str </summary>
+
+* Unique action play id ?  
+</details>
+
+<details>
+<summary>isbaserunningplay : bool </summary>
+
+* Is there base running this play  
+</details>
+
+<details>
+<summary>issubstitution : bool </summary>
+
+* Is this a substitution  
+</details>
+
+<details>
+<summary>battingorder : str </summary>
+
+* A weird batting order string that only has appeared once  
+</details>
+
+<details>
+<summary>count : PlayCount </summary>
+
+* Count. Dataclass: [Count](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>balls : int </summary>
+
+* number of balls  
+</details>
+
+<details>
+<summary>strikes : int </summary>
+
+* strike count  
+</details>
+
+<details>
+<summary>outs : int </summary>
+
+* number of outs  
+</details>
+
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitchdata : PitchData </summary>
+
+* Pitch data. Dataclass: [PitchData](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>startspeed : float </summary>
+
+* The starting speed of the pitch.  
+</details>
+
+<details>
+<summary>endspeed : float </summary>
+
+* The ending speed of the pitch.  
+</details>
+
+<details>
+<summary>strikezonetop : float </summary>
+
+* The top of the strike zone.  
+</details>
+
+<details>
+<summary>strikezonebottom : float </summary>
+
+* The bottom of the strike zone.  
+</details>
+
+<details>
+<summary>coordinates : PitchCoordinates </summary>
+
+* The coordinates of the pitch. Dataclass: [PitchCoordinates](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py) 
+
+<blockquote>
+
+<details>
+<summary>ay : float </summary>
+
+* Ball acceleration on the y axis  
+</details>
+
+<details>
+<summary>az : float </summary>
+
+* Ball acceleration on the z axis  
+</details>
+
+<details>
+<summary>pfxx : float </summary>
+
+* horizontal movement of the ball in inches  
+</details>
+
+<details>
+<summary>pfxz : float </summary>
+
+* Vertical movement of the ball in inches  
+</details>
+
+<details>
+<summary>px : float </summary>
+
+* Horizontal position in feet of the ball as it crosses the front axis of home plate  
+</details>
+
+<details>
+<summary>pz : float </summary>
+
+* Vertical position in feet of the ball as it crosses the front axis of home plate  
+</details>
+
+<details>
+<summary>vx0 : float </summary>
+
+* Velocity of the ball from the x-axis  
+</details>
+
+<details>
+<summary>vy0 : float </summary>
+
+* Velocity of the ball from the y axis, this is negative becuase 0,0,0 is behind the batter and the ball travels from pitcher mound towards 0,0,0  
+</details>
+
+<details>
+<summary>vz0 : float </summary>
+
+* Velocity of the ball from the z axis  
+</details>
+
+<details>
+<summary>x0 : float </summary>
+
+* Coordinate location of the ball at the point it was reeased from pitchers hand on the x axis (time=0)  
+</details>
+
+<details>
+<summary>y0 : float </summary>
+
+* Coordinate location of the ball at the point it was reeased from pitchers hand on the y axis (time=0)  
+</details>
+
+<details>
+<summary>z0 : float </summary>
+
+* Coordinate location of the ball at the point it was reeased from pitchers hand on the z axis (time=0)  
+</details>
+
+<details>
+<summary>ax : float </summary>
+
+* Ball acceleration on the x axis  
+</details>
+
+<details>
+<summary>x : float </summary>
+
+* X coordinate where pitch crossed front of home plate  
+</details>
+
+<details>
+<summary>y : float </summary>
+
+* Y coordinate where pitch crossed front of home plate  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>breaks : PitchBreak </summary>
+
+* The break data of the pitch. Dataclass: [PitchBreak](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py) 
+
+<blockquote>
+
+<details>
+<summary>breakangle : float </summary>
+
+* Degrees clockwise (batter's view) that the plane of the pitch deviates from the vertical  
+</details>
+
+<details>
+<summary>breaklength : float </summary>
+
+* Max distance that the pitch separates from the straight line between pitch start and pitch end  
+</details>
+
+<details>
+<summary>breaky : int </summary>
+
+* Distance from home plate where the break is greatest  
+</details>
+
+<details>
+<summary>spinrate : int </summary>
+
+* Pitch spinRate  
+</details>
+
+<details>
+<summary>spindirection : int </summary>
+
+* Pitch spinDirection  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>zone : float </summary>
+
+* The zone in which the pitch was thrown.  
+</details>
+
+<details>
+<summary>typeconfidence : float </summary>
+
+* The confidence in the type of pitch thrown.  
+</details>
+
+<details>
+<summary>platetime : float </summary>
+
+* The amount of time the pitch was in the air.  
+</details>
+
+<details>
+<summary>extension : float </summary>
+
+* The extension of the pitch.  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>hitdata : HitData </summary>
+
+* Hit data. Dataclass: [HitData](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>launchspeed : float </summary>
+
+* Hit launch speed  
+</details>
+
+<details>
+<summary>launchangle : int </summary>
+
+* Hit launch angle  
+</details>
+
+<details>
+<summary>totaldistance : int </summary>
+
+* Hits total distance  
+</details>
+
+<details>
+<summary>trajectory : str </summary>
+
+* Hit trajectory  
+</details>
+
+<details>
+<summary>hardness : str </summary>
+
+* Hit hardness  
+</details>
+
+<details>
+<summary>location : str </summary>
+
+* Hit location  
+</details>
+
+<details>
+<summary>coordinates : HitCoordinate </summary>
+
+* Hit coordinates. Dataclass: [HitCoordinate](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>coordx : int </summary>
+
+* X coordinate for hit.   
+* Can also get this value with coordinates.x instead of coordinates.coordx
+</details>
+
+<details>
+<summary>coordy : int </summary>
+
+* Y coordinate for hit.   
+* Can also get this value with coordinates.y instead of coordinates.coordy
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>player : Person </summary>
+
+* Player. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>cid : int </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>clink : str </summary>
+
+* Link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>position : Position </summary>
+
+* Position. Dataclass: [PrimaryPosition](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)  
+
+<blockquote>
+
+<details>
+<summary>code: str </summary>
+
+* code number of the Position
+</details>
+
+<details>
+<summary>name: str </summary>
+
+* the name of the Position
+</details>
+
+<details>
+<summary>type: str </summary>
+
+* the type of the Position
+</details>
+
+<details>
+<summary>abbreviation: str </summary>
+
+* the abbreviation of the Position
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>replacedplayer : Person </summary>
+
+* Replaced player. Dataclass [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)  
+
+<blockquote>
+
+<details>
+<summary>cid : int </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>clink : str </summary>
+
+* Link to person
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>playendtime : str </summary>
+
+* Time this play ends  
+</details>
+
+<details>
+<summary>atbatindex : int </summary>
+
+* The play index number  
+</details>
+
+<details>
+<summary>reviewdetails : PlayReviewDetails </summary>
+
+* Information on reviews if present. Dataclass: [PlayReviewDetails](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>isoverturned : bool </summary>
+
+    Was it overturned  
+</details>
+
+<details>
+<summary>inprogress : bool </summary>
+
+    Is it in progress  
+</details>
+
+<details>
+<summary>reviewtype : str </summary>
+
+    What type of review  
+</details>
+
+<details>
+<summary>challengeteamid : int </summary>
+
+    The team issuing the challenge review  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>currentplay : Play </summary>
+
+* The current play in this game. Dataclass: [Play](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/play.py)
+
+<blockquote>
+
+<details>
+<summary>result : PlayResult </summary>
+
+* Play result. Dataclass: [PlayResult](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>type : str </summary>
+
+* Play result type  
+</details>
+
+<details>
+<summary>event : str </summary>
+
+* Play event  
+</details>
+
+<details>
+<summary>eventtype : str </summary>
+
+* Event type  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* Event description  
+</details>
+
+<details>
+<summary>rbi : int </summary>
+
+* Number of RBI's  
+</details>
+
+<details>
+<summary>awayscore : int </summary>
+
+* Score for away team  
+</details>
+
+<details>
+<summary>homescore : int </summary>
+
+* Score for home team  
+</details>
+
+<details>
+<summary>isout : bool </summary>
+
+* If the play was an out  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>about : PlayAbout </summary>
+
+* Information about this play. Dataclass: [PlayAbout](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>atbatindex : int </summary>
+
+* Current at bat index  
+</details>
+
+<details>
+<summary>halfinning : str </summary>
+
+* What side of the inning  
+</details>
+
+<details>
+<summary>istopinning : bool </summary>
+
+* Is this inning the top of the inning  
+</details>
+
+<details>
+<summary>inning : int </summary>
+
+* What number of inning we are in  
+</details>
+
+<details>
+<summary>starttime : str </summary>
+
+* The start time for this play  
+</details>
+
+<details>
+<summary>endtime : str </summary>
+
+* The end time for this play  
+</details>
+
+<details>
+<summary>iscomplete : bool </summary>
+
+* Is this play complete  
+</details>
+
+<details>
+<summary>isscoringplay : bool </summary>
+
+* is this play a scoring play  
+</details>
+
+<details>
+<summary>hasreview : bool </summary>
+
+* Dose this play have a review  
+</details>
+
+<details>
+<summary>hasout : bool </summary>
+
+* Does this play have a out  
+</details>
+
+<details>
+<summary>captivatingindex : int </summary>
+
+* What is the captivating index for this play  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>count : PlayCount </summary>
+
+* This plays count. Dataclass: [PlayCount](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>balls : int </summary>
+
+* Number of balls  
+</details>
+
+<details>
+<summary>strikes : int </summary>
+
+* Strike count  
+</details>
+
+<details>
+<summary>outs : int </summary>
+
+* Number of outs  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>matchup : PlayMatchup </summary>
+
+* This plays matchup. Dataclass: [PlayMatchup](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/matchup/matchup.py)
+
+<blockquote>
+
+<details>
+<summary>batter : Person </summary>
+
+* Matchup batter. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* Id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* Full_name of the person  
+</details>
+
+<details>
+<summary>link: str </summary>
+
+* Persons link  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>batside : CodeDesc </summary>
+
+* batters batside. [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* Code to reference batside  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* Description of the batside  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitcher : Person </summary>
+
+* Matchup pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* Id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* Full_name of the person  
+</details>
+
+<details>
+<summary>link: str </summary>
+
+* Persons link  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitchhand : PlayMatchupSide </summary>
+
+* Pitchers side. [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* Code to reference pitchside  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* Description of the pitchside  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>batterhotcoldzones : List </summary>
+
+* Batter hot and cold zones  
+</details>
+
+<details>
+<summary>pitcherhotcoldzones : List </summary>
+
+* Pitcher hot and cold zones  
+</details>
+
+<details>
+<summary>splits : PlayMatchupSplits </summary>
+
+* PlayMatchupSplits. Dataclass: [PlayMatchupSplits](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/matchup/attributes.py)  
+
+<blockquote>
+
+<details>
+<summary>batter : str </summary>
+
+* Batter play split  
+</details>
+
+<details>
+<summary>pitcher : str </summary>
+
+* Pitcher  play split  
+</details>
+
+<details>
+<summary>menonbase : str </summary>
+
+* Menonbase play split  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+
+</details>
+
+<details>
+<summary>pitchindex : List[int] </summary>
+
+* Pitch index for this play, indexing playEvents  
+</details>
+
+<details>
+<summary>actionindex : List[int] </summary>
+
+* Action index for this play, indexing playEvents  
+</details>
+
+<details>
+<summary>runnerindex : List[int] </summary>
+
+* Runner index for this play, indexing runners  
+</details>
+
+<details>
+<summary>runners : List[PlayRunner] </summary>
+
+* Runners. Dataclass: [PlayRunner](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/playrunner.py)
+
+<blockquote>
+
+<details>
+<summary>movement: RunnerMovement </summary>
+
+* Runner movements. Dataclass: [RunnerMovement](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/attributes.py) 
+
+<blockquote>
+
+<details>
+<summary>isout: bool </summary>
+
+* Was the running movement an out  
+</details>
+
+<details>
+<summary>outnumber: int </summary>
+
+* What is the outnumber  
+</details>
+
+<details>
+<summary>originbase: str </summary>
+
+* Original base  
+</details>
+
+<details>
+<summary>start: str </summary>
+
+* What base the runner started from  
+</details>
+
+<details>
+<summary>end: str </summary>
+
+* What base the runner ended at  
+</details>
+
+<details>
+<summary>outbase: str </summary>
+
+* Base runner was made out  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>details: RunnerDetails </summary>
+
+* Runner details. Dataclass: [RunnerDetails](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/attributes.py)  
+
+<blockquote>
+
+<details>
+<summary>event: str </summary>
+
+* Runner event  
+</details>
+
+<details>
+<summary>eventtype: str </summary>
+
+* Runner event type  
+</details>
+
+<details>
+<summary>runner: Person </summary>
+
+* Who the runner is. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>full_name : str </summary>
+
+* full_name of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>isscoringevent:  bool </summary>
+
+* Was this a scoring events  
+</details>
+
+<details>
+<summary>rbi: bool </summary>
+
+* Was this a rbi  
+</details>
+
+<details>
+<summary>earned: bool </summary>
+
+* Was it earned  
+</details>
+
+<details>
+<summary>teamunearned: bool </summary>
+
+* Was it unearned  
+</details>
+
+<details>
+<summary>playindex: int </summary>
+
+* Play index  
+</details>
+
+<details>
+<summary>movementreason: str </summary>
+
+* Reason for the movement  
+</details>
+
+<details>
+<summary>responsiblepitcher: Person </summary>
+
+* Who was the responsible pitcher. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>credits: List[RunnerCredits] </summary>
+
+* Runner credits. Dataclass: [RunnerCredits](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playrunner/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>player: Person </summary>
+
+* The player. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>id : int </summary>
+
+* id number of the person  
+</details>
+
+<details>
+<summary>link : str </summary>
+
+* Link to person  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>position: RunnerCreditsPosition </summary>
+
+* The position. Dataclass: [RunnerCreditsPosition](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>code: str </summary>
+
+* code number of the Position  
+</details>
+
+<details>
+<summary>name: str </summary>
+
+* the name of the Position  
+</details>
+
+<details>
+<summary>type: str </summary>
+
+* the type of the Position  
+</details>
+
+<details>
+<summary>abbreviation: str </summary>
+
+* the abbreviation of the Position  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>credit: str </summary>
+
+* The credit  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>playevents : List[PlayEvent] </summary>
+
+* Play events. Dataclass: [PlayEvent](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/playevent/playevent.py)
+
+<blockquote>
+
+<details>
+<summary>details : PlayDetails </summary>
+
+* Event details. Dataclass: [PlayDetails](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>call : CodeDesc </summary>
+
+* play call code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the call  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the call  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* description of the play  
+</details>
+
+<details>
+<summary>event : str </summary>
+
+* type of event  
+</details>
+
+<details>
+<summary>eventtype : str </summary>
+
+* type of event  
+</details>
+
+<details>
+<summary>isinplay : bool </summary>
+
+* is the ball in play true or false  
+</details>
+
+<details>
+<summary>isstrike : bool </summary>
+
+* is the ball a strike true or false  
+</details>
+
+<details>
+<summary>isball : bool </summary>
+
+* is it a ball true or false  
+</details>
+
+<details>
+<summary>isbasehit : bool </summary>
+
+* is the event a base hit true or false  
+</details>
+
+<details>
+<summary>isatbat : bool </summary>
+
+* is the event at bat true or false  
+</details>
+
+<details>
+<summary>isplateappearance : bool </summary>
+
+* is the event a at play appears true or false  
+</details>
+
+<details>
+<summary>type : CodeDesc </summary>
+
+* type of pitch code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the type  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the type  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>batside : CodeDesc </summary>
+
+* bat side code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the batside  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the batside  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>pitchhand : CodeDesc </summary>
+
+* pitch hand code and description. Dataclass: [CodeDesc](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>code : str </summary>
+
+* the code in reference to the pitchhand  
+</details>
+
+<details>
+<summary>description : str </summary>
+
+* the description of the pitchhand  
+</details>
+
+</blockquote>
+  
+</details>
+
+<details>
+<summary>fromcatcher : bool </summary>
+
+* From catcher  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>index : int </summary>
+
+* Event index  
+</details>
+
+<details>
+<summary>starttime : str </summary>
+
+* Event start time  
+</details>
+
+<details>
+<summary>endtime : str </summary>
+
+* Event end time  
+</details>
+
+<details>
+<summary>ispitch : bool </summary>
+
+* Is this event a pitch  
+</details>
+
+<details>
+<summary>type : str </summary>
+
+* Type  
+</details>
+
+<details>
+<summary>playid : str </summary>
+
+* Unique play id ?  
+</details>
+
+<details>
+<summary>pitchnumber : int </summary>
+
+* Pitch number  
+</details>
+
+<details>
+<summary>actionplayid : str </summary>
+
+* Unique action play id ?  
+</details>
+
+<details>
+<summary>isbaserunningplay : bool </summary>
+
+* Is there base running this play  
+</details>
+
+<details>
+<summary>issubstitution : bool </summary>
+
+* Is this a substitution  
+</details>
+
+<details>
+<summary>battingorder : str </summary>
+
+* A weird batting order string that only has appeared once  
+</details>
+
+<details>
+<summary>count : PlayCount </summary>
+
+* Count. Dataclass: [Count](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>balls : int </summary>
+
+* number of balls  
+</details>
+
+<details>
+<summary>strikes : int </summary>
+
+* strike count  
+</details>
+
+<details>
+<summary>outs : int </summary>
+
+* number of outs  
+</details>
+
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>pitchdata : PitchData </summary>
+
+* Pitch data. Dataclass: [PitchData](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>startspeed : float </summary>
+
+* The starting speed of the pitch.  
+</details>
+
+<details>
+<summary>endspeed : float </summary>
+
+* The ending speed of the pitch.  
+</details>
+
+<details>
+<summary>strikezonetop : float </summary>
+
+* The top of the strike zone.  
+</details>
+
+<details>
+<summary>strikezonebottom : float </summary>
+
+* The bottom of the strike zone.  
+</details>
+
+<details>
+<summary>coordinates : PitchCoordinates </summary>
+
+* The coordinates of the pitch. Dataclass: [PitchCoordinates](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py) 
+
+<blockquote>
+
+<details>
+<summary>ay : float </summary>
+
+* Ball acceleration on the y axis  
+</details>
+
+<details>
+<summary>az : float </summary>
+
+* Ball acceleration on the z axis  
+</details>
+
+<details>
+<summary>pfxx : float </summary>
+
+* horizontal movement of the ball in inches  
+</details>
+
+<details>
+<summary>pfxz : float </summary>
+
+* Vertical movement of the ball in inches  
+</details>
+
+<details>
+<summary>px : float </summary>
+
+* Horizontal position in feet of the ball as it crosses the front axis of home plate  
+</details>
+
+<details>
+<summary>pz : float </summary>
+
+* Vertical position in feet of the ball as it crosses the front axis of home plate  
+</details>
+
+<details>
+<summary>vx0 : float </summary>
+
+* Velocity of the ball from the x-axis  
+</details>
+
+<details>
+<summary>vy0 : float </summary>
+
+* Velocity of the ball from the y axis, this is negative becuase 0,0,0 is behind the batter and the ball travels from pitcher mound towards 0,0,0  
+</details>
+
+<details>
+<summary>vz0 : float </summary>
+
+* Velocity of the ball from the z axis  
+</details>
+
+<details>
+<summary>x0 : float </summary>
+
+* Coordinate location of the ball at the point it was reeased from pitchers hand on the x axis (time=0)  
+</details>
+
+<details>
+<summary>y0 : float </summary>
+
+* Coordinate location of the ball at the point it was reeased from pitchers hand on the y axis (time=0)  
+</details>
+
+<details>
+<summary>z0 : float </summary>
+
+* Coordinate location of the ball at the point it was reeased from pitchers hand on the z axis (time=0)  
+</details>
+
+<details>
+<summary>ax : float </summary>
+
+* Ball acceleration on the x axis  
+</details>
+
+<details>
+<summary>x : float </summary>
+
+* X coordinate where pitch crossed front of home plate  
+</details>
+
+<details>
+<summary>y : float </summary>
+
+* Y coordinate where pitch crossed front of home plate  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>breaks : PitchBreak </summary>
+
+* The break data of the pitch. Dataclass: [PitchBreak](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py) 
+
+<blockquote>
+
+<details>
+<summary>breakangle : float </summary>
+
+* Degrees clockwise (batter's view) that the plane of the pitch deviates from the vertical  
+</details>
+
+<details>
+<summary>breaklength : float </summary>
+
+* Max distance that the pitch separates from the straight line between pitch start and pitch end  
+</details>
+
+<details>
+<summary>breaky : int </summary>
+
+* Distance from home plate where the break is greatest  
+</details>
+
+<details>
+<summary>spinrate : int </summary>
+
+* Pitch spinRate  
+</details>
+
+<details>
+<summary>spindirection : int </summary>
+
+* Pitch spinDirection  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>zone : float </summary>
+
+* The zone in which the pitch was thrown.  
+</details>
+
+<details>
+<summary>typeconfidence : float </summary>
+
+* The confidence in the type of pitch thrown.  
+</details>
+
+<details>
+<summary>platetime : float </summary>
+
+* The amount of time the pitch was in the air.  
+</details>
+
+<details>
+<summary>extension : float </summary>
+
+* The extension of the pitch.  
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>hitdata : HitData </summary>
+
+* Hit data. Dataclass: [HitData](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>launchspeed : float </summary>
+
+* Hit launch speed  
+</details>
+
+<details>
+<summary>launchangle : int </summary>
+
+* Hit launch angle  
+</details>
+
+<details>
+<summary>totaldistance : int </summary>
+
+* Hits total distance  
+</details>
+
+<details>
+<summary>trajectory : str </summary>
+
+* Hit trajectory  
+</details>
+
+<details>
+<summary>hardness : str </summary>
+
+* Hit hardness  
+</details>
+
+<details>
+<summary>location : str </summary>
+
+* Hit location  
+</details>
+
+<details>
+<summary>coordinates : HitCoordinate </summary>
+
+* Hit coordinates. Dataclass: [HitCoordinate](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/data/data.py)
+
+<blockquote>
+
+<details>
+<summary>coordx : int </summary>
+
+* X coordinate for hit.   
+* Can also get this value with coordinates.x instead of coordinates.coordx
+</details>
+
+<details>
+<summary>coordy : int </summary>
+
+* Y coordinate for hit.   
+* Can also get this value with coordinates.y instead of coordinates.coordy
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>player : Person </summary>
+
+* Player. Dataclass: [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)
+
+<blockquote>
+
+<details>
+<summary>cid : int </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>clink : str </summary>
+
+* Link to person
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>position : Position </summary>
+
+* Position. Dataclass: [PrimaryPosition](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/attributes.py)  
+
+<blockquote>
+
+<details>
+<summary>code: str </summary>
+
+* code number of the Position
+</details>
+
+<details>
+<summary>name: str </summary>
+
+* the name of the Position
+</details>
+
+<details>
+<summary>type: str </summary>
+
+* the type of the Position
+</details>
+
+<details>
+<summary>abbreviation: str </summary>
+
+* the abbreviation of the Position
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>replacedplayer : Person </summary>
+
+* Replaced player. Dataclass [Person](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/people/people.py)  
+
+<blockquote>
+
+<details>
+<summary>cid : int </summary>
+
+* id number of the person
+</details>
+
+<details>
+<summary>clink : str </summary>
+
+* Link to person
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>playendtime : str </summary>
+
+* Time this play ends  
+</details>
+
+<details>
+<summary>atbatindex : int </summary>
+
+* The play index number  
+</details>
+
+<details>
+<summary>reviewdetails : PlayReviewDetails </summary>
+
+* Information on reviews if present. Dataclass: [PlayReviewDetails](https://github.com/zero-sum-seattle/python-mlb-statsapi/blob/development/mlbstatsapi/models/game/livedata/plays/play/attributes.py)
+
+<blockquote>
+
+<details>
+<summary>isoverturned : bool </summary>
+
+    Was it overturned  
+</details>
+
+<details>
+<summary>inprogress : bool </summary>
+
+    Is it in progress  
+</details>
+
+<details>
+<summary>reviewtype : str </summary>
+
+    What type of review  
+</details>
+
+<details>
+<summary>challengeteamid : int </summary>
+
+    The team issuing the challenge review  
+</details>
+
+</blockquote>
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>scoringplays : List[int] </summary>
+
+* Which plays are scoring plays, indexed with allPlays  
+</details>
+
+<details>
+<summary>playsbyinning : List[PlayByInning] </summary>
+
+* Plays by inning  
+</details>
+
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>linescore : Linescore  </summary>
+
+* This games linescore  
+</details>
+
+<details>
+<summary>boxscore : BoxScore  </summary>
+
+* This games boxscore  
+</details>
+
+<details>
+<summary>leaders : LiveDataLeaders  </summary>
+
+* The data leaders for this game  
+</details>
+
+<details>
+<summary>decisions : LiveDataDecisions = None  </summary>
+
+* Decisions for this game, Ie a winner or a loosers  
+</details>
+
+
+</blockquote>
+
 </details>
 
 
