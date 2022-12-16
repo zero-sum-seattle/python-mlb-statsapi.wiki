@@ -1,7 +1,6 @@
 ## Usage that returns Division objects
 
-`get_division`
-----------
+### `get_division`
 
 Description: Returns a Division
 
@@ -12,8 +11,7 @@ Description: Returns a Division
 | `divison_id` | string/int | Yes      | divisionId to return a directory of division(s) for a specific division. | None
 
 
-`get_divisions`
-----------
+### `get_divisions`
 
 Description: Return all divisons
 
