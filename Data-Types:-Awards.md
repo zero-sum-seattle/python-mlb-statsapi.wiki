@@ -1,7 +1,6 @@
 ## Usage that returns Award objects
 
-`get_awards`
-----------
+### `get_awards`
 
 Description: Return a list of awards
 
