@@ -1,7 +1,6 @@
 ## Usage that returns Draft(Round) objects
 
-`get_draft`
-----------
+### `get_draft`
 
 Description: Returns a draft object for year_id
 
