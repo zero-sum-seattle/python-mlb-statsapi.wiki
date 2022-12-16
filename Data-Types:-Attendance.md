@@ -1,7 +1,6 @@
 ## Usage that returns Attendance objects
 
-`get_attendance`
-----------
+### `get_attendance`
 
 Description: Returns attendance data based on teamId, leagueId, or leagueListId. Required Parameters (at least one)
 
@@ -336,6 +335,7 @@ Description: Returns attendance data based on teamId, leagueId, or leagueListId.
 
 * Game type description
 </details>
+
 <!-- End Game Type -->
 
 </blockquote>
