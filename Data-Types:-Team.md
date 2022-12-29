@@ -416,6 +416,64 @@ Description: Return all Team Objects from sportId
 | `allStarStatuses` | string    | No       | Insert allStarStatuses to populate a teams based on Allstar status for a given season. There are two status types: Y and N |
 | `gameType`   | string    | No       | Comma delimited list of specific fields to be returned. Format: topLevelNode, childNode, attribute |
 
+### `get_team_id`
+----------
+
+Description: Return Team Id(s) from team_name
+
+**Parameters:**
+
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `team_name`   | string| Yes       | Search team name | 
+| `search_key` | string| No     | Search key | 'name'
+
+**Other Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `sportId`  | string/int| No      | sport id number for team search. | 
+
+### `get_team_coaches`
+----------
+
+Description: Return all Coaches from team_id
+
+**Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `team_id`  | string/int| Yes      | unique team id of team |
+
+**Other Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `season`  | string/int | Yes      | Insert year to return a directory of players based on roster status for a particular club in a specific season. |
+| `date`  | string | Yes      | unique team id of team |
+| `fields`  | string/int| Yes      | Comma delimited list of specific fields to be returned. Format: topLevelNode, childNode, attribute |
+
+### `get_team_roster`
+----------
+
+Description: Return all Player Objects from team_id
+
+**Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `team_id`  | string/int| Yes      | unique team id of team |
+
+**Other Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `team_id`  | string/int| Yes      | unique team id of team |
+| `rosterType`  | string | Yes      | Insert teamId to return a directory of players based on roster status for a particular club. rosterType's include 40Man, fullSeason, fullRoster, nonRosterInvitees, active, allTime, depthChart, and gameday. |
+| `season`  | string/int | Yes      | Insert year to return a directory of players based on roster status for a particular club in a specific season. |
+| `date`  | string | Yes      | unique team id of team |
+| `fields`  | string/int| Yes      | Comma delimited list of specific fields to be returned. Format: topLevelNode, childNode, attribute |
 
 ## Example output from MLB stats api endpoint
 
@@ -423,10 +481,26 @@ Description: Return all Team Objects from sportId
 ```https://statsapi.mlb.com/api/v1/teams?sportId=1```
 
 #### Equivelant with *python-mlb-statsapi*:   
-```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_teams(sport_id = 1)
+```python
+>>> import mlbstatsapi
+>>>
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> team_id = mlb.get_team_id("Seattle Mariners")
+>>> print(team_id)
+[136]
+>>>
+>>> team = mlb.get_team(team_ids[0])
+>>> print(team)
+Team(id=136, link=/api/v1/teams/136, name=Seattle Mariners, springleague=League(id=114, link=/api/v1/league/114, name=Cactus League), allstarstatus=N, season=2022, venue=Venue(id=680, link=/api/v1/venues/680, name=T-Mobile Park), springvenue=Venue(id=2530, link=/api/v1/venues/2530, name=None), teamcode=sea, filecode=sea, abbreviation=SEA, teamname=Mariners, locationname=Seattle, firstyearofplay=1977, league=League(id=103, link=/api/v1/league/103, name=American League), division=Division(id=200, link='/api/v1/divisions/200', name='American League West', season=None, nameshort=None, abbreviation=None, league=None, sport=None, haswildcard=None, sortorder=None, numplayoffteams=None, active=None), sport=Sport(id=1, link=/api/v1/sports/1), shortname=Seattle, franchisename=Seattle, clubname=Mariners, active=True)
+>>>
+>>>
+>>> roster = mlb.get_team_roster(team_ids[0])
+>>> print(roster)
+[Player(), Player(), Player()]
+>>>
+>>> coaches = mlb.get_team_coaches(team_ids[0])
+>>> print(coaches)
+[Coach(), Coach(), Coach()]
+>>>
 ```
