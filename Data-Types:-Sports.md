@@ -79,7 +79,17 @@ Description: Return all sports
 | ---------- | --------- | -------- | ----------------------------------- | -------
 | `fields` | string | No      | Comma delimited list of specific fields to be returned. Format: topLevelNode, childNode, attribute |
 
+### `get_sport_id`
+----------
+Description: Return sport id 
 
+
+**Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `sport_name` | string | Yes      | Sport name |
+| `search_key` | string | No      | Search key name | 'name'
 
 ## Example output from MLB stats api endpoint
 
@@ -87,10 +97,18 @@ Description: Return all sports
 ```http://statsapi.mlb.com/api/v1/sports```
 
 #### Equivelant with *python-mlb-statsapi*:   
-```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_sports()
+```python
+>>> import mlbstatsapi
+>>>
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> sport_id = mlb.get_sport_id("Major League Baseball")
+>>>
+>>> print(sport_id)
+[1]
+>>> sport = mlb.get_sport(sport_id[0])
+>>>
+>>> print(sport)
+Sport(id=1, link=/api/v1/sports/1, name=Major League Baseball, code=mlb, abbreviation=MLB, sortorder=11, activestatus=True)
+>>>
 ```
