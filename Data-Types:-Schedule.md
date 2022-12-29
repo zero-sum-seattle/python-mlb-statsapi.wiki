@@ -596,10 +596,24 @@ Description: Returns a schedule object
 ```https://statsapi.mlb.com/api/v1/schedule?sportId=1```
 
 #### Equivelant with *python-mlb-statsapi*:   
-```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_schedule()
+```python
+>>> import mlbstatsapi
+>>>
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> schedule = mlb.get_schedule('2022-10-13')
+>>>
+>>> print(schedule)
+Schedule(totalitems=2, totalevents=0, totalgames=2, totalgamesinprogress=0, dates=[ScheduleDates(date=2022-10-13, totalgames=2)])
+>>>
+>>> dates = schedule.dates
+>>> for date in dates:
+...     for game in date.games:
+...             print(game.teams.home)
+...             print(game.teams.away)
+...
+ScheduleGameTeam(gamepk=LeagueRecord(wins=2, losses=0, pct='1.000', ties=None), team=Team(id=117, link=/api/v1/teams/117, name=Houston Astros))
+ScheduleGameTeam(gamepk=LeagueRecord(wins=0, losses=2, pct='.000', ties=None), team=Team(id=136, link=/api/v1/teams/136, name=Seattle Mariners))
+ScheduleGameTeam(gamepk=LeagueRecord(wins=1, losses=1, pct='.500', ties=None), team=Team(id=147, link=/api/v1/teams/147, name=New York Yankees))
+ScheduleGameTeam(gamepk=LeagueRecord(wins=1, losses=1, pct='.500', ties=None), team=Team(id=114, link=/api/v1/teams/114, name=Cleveland Guardians))
 ```
