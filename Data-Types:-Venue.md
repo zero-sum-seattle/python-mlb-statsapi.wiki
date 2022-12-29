@@ -245,6 +245,18 @@ Description: Return all venues
 | `season`   | string/int | No | Insert year to return venue directorial information for a given season.  | 
 | `fields`   | string | No | Comma delimited list of specific fields to be returned. Format: topLevelNode, childNode, attribute | 
 
+### `get_venue_id`
+----------
+
+Description: Return venue id
+
+**Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `venue_name`  | string/int | Yes      | venue name. |
+| `search_key`  | string/int | No      | venue name. | name
+
 
 ## Example output from MLB stats api endpoint
 
@@ -252,10 +264,16 @@ Description: Return all venues
 ```https://statsapi.mlb.com/api/v1/venues?venueIds=15```
 
 #### Equivelant with *python-mlb-statsapi*:   
-```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_venue(venue_id = 15)
+```python
+>>> import mlbstatsapi
+>>> 
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> venue_ids = mlb.get_venue_id("PNC Park")
+[31]
+>>>
+>>> venue = mlb.get_venue(venue_ids[0])
+>>>
+>>> print(venue)
+Venue(id=31, link=/api/v1/venues/31, name=PNC Park, fieldinfo=FieldInfo(capacity=38753, turftype=Grass, rooftype=Open, leftline=325, left=389, leftcenter=410, center=399, rightcenter=375, rightline=320), active=True)
 ```
