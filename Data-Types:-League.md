@@ -303,9 +303,20 @@ Description: Return all leagues
 | ---------- | --------- | -------- | ----------------------------------- | -------
 | `leagueId` | string | No      | leagueId(s) to return league information for specific leagues. Format '103,104'|
 | `sportId` | string | No      | Insert sportId to return league information for a specific sport. For a list of all sportIds: http://statsapi.mlb.com/api/v1/sports|
-| `seasons` | string | No      | Insert year(s) to return league information for a specific season. |
+| `season` | string | No      | Insert year(s) to return league information for a specific season. |
 | `fields` | string | No      | Comma delimited list of specific fields to be returned. Format: topLevelNode, childNode, attribute |
 
+### `get_league_id`
+----------
+
+Description: Return league id
+
+
+**Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `league_name` | string | Yes      | League name |
 
 
 ## Example output from MLB stats api endpoint
@@ -314,10 +325,18 @@ Description: Return all leagues
 ```https://statsapi.mlb.com/api/v1/league?leagueIds=103&seasons=2018```
 
 #### Equivelant with *python-mlb-statsapi*:   
-```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_league(league_id = 103, seasons = 2018)
+```python
+>>> import mlbstatsapi
+>>>
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> league_id = mlb.get_league_id("American League")
+>>>
+>>> print(league_id)
+[103]
+>>>
+>>> league = mlb.get_league(league_id = 103, season = 2018)
+>>>
+>>> print(league)
+League(id=103, link=/api/v1/league/103, name=American League, abbreviation=AL, nameshort=American, seasonstate=offseason, haswildcard=True, hassplitseason=False, numgames=162, hasplayoffpoints=False, numteams=15, numwildcardteams=2, seasondateinfo=Season(seasonid=2018, preseasonstartdate=2018-02-21, preseasonenddate=2018-03-27, seasonstartdate=2018-02-23, springstartdate=2018-02-23, springenddate=2018-03-27, regularseasonstartdate=2018-03-29, lastdate1sthalf=2018-07-15, allstardate=2018-07-17, firstdate2ndhalf=2018-07-19, regularseasonenddate=2018-10-01, postseasonstartdate=2018-10-03, postseasonenddate=2018-10-28, seasonenddate=2018-10-28, offseasonstartdate=2018-10-29, offseasonenddate=2019-02-20, seasonlevelgamedaytype=P, gamelevelgamedaytype=P, qualifierplateappearances=3.1, qualifieroutspitched=6000.0), season=2018, orgcode=AL, conferencesinuse=False, divisionsinuse=True, sport=Sport(id=1, link=/api/v1/sports/1), sortorder=21, active=True)
 ```
