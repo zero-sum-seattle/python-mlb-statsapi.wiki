@@ -141,7 +141,22 @@ Description: Return all divisons
 | `leagueId` | string/int | No      | Insert leagueId to return a directory of division(s) for all divisions in a specific league. | None
 | `sportId` | string/int | No      | Insert a sportId to return a directory of division(s) for all divisions in a specific sport. | None
 
+### `get_division_id`
+----------
 
+Description: Return division ids
+
+**Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `division_name` | string | Yes      | Division name |
+
+**Other Parameters:**
+
+| Name       | Type      | Required | Description                         | Default
+| ---------- | --------- | -------- | ----------------------------------- | -------
+| `search_key` | string | No      | description | 'name'
 
 ## Example output from MLB stats api endpoint
 
@@ -149,10 +164,19 @@ Description: Return all divisons
 ```https://statsapi.mlb.com/api/v1/divisions?divisionId=200&leagueId=103&sportId=1```
 
 #### Equivelant with *python-mlb-statsapi*:   
-```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_division(division_id = 200, leagueId = 103, sportId = 1)
+```python
+>>> import mlbstatsapi
+>>>
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> division_ids = mlb.get_division_id("American League West")
+>>>
+>>> print(division_ids)
+[200]
+>>>
+>>>
+>>> division = mlb.get_division(division_id = 200, leagueId = 103, sportId = 1)
+>>>
+>>> print(division)
+Division(id=200, link=/api/v1/divisions/200, name=American League West, season=2022, nameshort=AL West, abbreviation=ALW, league=League(id=103, link=/api/v1/league/103), sport=Sport(id=1, link=/api/v1/sports/1), haswildcard=False, sortorder=24, numplayoffteams=1, active=True)
 ```
