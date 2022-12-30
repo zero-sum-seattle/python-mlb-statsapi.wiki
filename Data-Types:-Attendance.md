@@ -364,10 +364,13 @@ Description: Returns attendance data based on teamId, leagueId, or leagueListId.
 ```https://statsapi.mlb.com/api/v1/attendance?teamId=110&leagueId=103&season=2014&leagueListId=mlb&gameType=D```
 
 #### Equivelant with *python-mlb-statsapi*:   
-```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_attendance(team_id = 110, league_id = 103, league_list_id = 'mlb', gameType = 'd', season = 2014)
+```python
+>>> import mlbstatsapi
+>>>
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> attendance = mlb.get_attendance(team_id = 110, league_id = 103, league_list_id = 'mlb', season = 2021)
+>>>
+>>> print(attendance)
+Attendance(aggregatetotals=AttendanceTotals(openingstotalaway=80, openingstotalhome=78, openingstotallost=3, attendanceaverageytd=13319, attendancehigh=30898, attendancehighdate=2021-07-24T00:00:00, attendancetotal=2104458, attendancetotalaway=1311229, attendancetotalhome=793229, attendanceaverageaway=16390, attendanceaveragehome=10170), records=[AttendanceRecords(openingstotal=158, openingstotalaway=80, openingstotalhome=78, openingstotallost=3, gamestotal=167, gamesawaytotal=83, gameshometotal=84, year=2021, attendanceaverageytd=13319, attendancetotal=2104458, gametype={'id': 'R', 'description': 'Regular Season'}, team=Team(id=110, link=/api/v1/teams/110, name=Baltimore Orioles), attendanceaverageaway=16390, attendanceaveragehome=10170, attendancehigh=30898, attendancehighdate=2021-07-24T00:00:00, attendancehighgame=AttendanceHighLowGame(gamepk=633195, link='/api/v1.1/game/633195/feed/live', content=AttendanceHighLowGameContent(link='/api/v1/game/633195/content'), daynight='day'), attendancelow=4147, attendancelowdate=2021-04-15T00:00:00, attendancelowgame=AttendanceHighLowGame(gamepk=634571, link='/api/v1.1/game/634571/feed/live', content=AttendanceHighLowGameContent(link='/api/v1/game/634571/content'), daynight='day'), attendancetotalaway=1311229, attendancetotalhome=793229, attendanceopeningaverage=9921, gameType=AttendenceGameType(id='R', description='Regular Season'))])
 ```
