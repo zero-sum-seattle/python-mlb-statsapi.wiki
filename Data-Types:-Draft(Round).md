@@ -305,9 +305,15 @@ Description: Returns a draft object for year_id
 
 #### Equivelant with *python-mlb-statsapi*:   
 ```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_draft(year_id = 2018, round=1, name = M, school = A, position = P, teamId = 116, playerId = 663554, bisPlayerId = 759143)
+>>> import mlbstatsapi
+>>>
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> draft_year = mlb.get_draft(year_id = 2018)
+>>> 
+>>> print(draft_year)
+[Round(round=1, picks=[DraftPick(), DraftPick(), DraftPick()], Round(round=2, picks=[DraftPick(), DraftPick(), DraftPick()])]
+>>>
+>>> draft = mlb.get_graft(year_id = 2021, round = 2)
+[Round(round=2, picks=[DraftPick(), DraftPick(), DraftPick()])]
 ```
