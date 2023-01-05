@@ -170,6 +170,12 @@ Stat Groups.
 <blockquote>
 
 <details>
+<summary>stat : Stats  </summary>
+
+* stats of the split  
+</details>
+
+<details>
 <summary>season : int  </summary>
 
 * Season of the split  
