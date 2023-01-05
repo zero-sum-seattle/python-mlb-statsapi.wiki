@@ -193,6 +193,35 @@ Stat Groups.
 * rank of split  
 </details>
 
+<details>
+<summary>position : Position  </summary>
+
+* position of the split  
+</details>
+
+<details>
+<summary>team : Team  </summary>
+
+* team of the split  
+</details>
+
+<details>
+<summary>player : Person  </summary>
+
+* player of the split  
+</details>
+
+<details>
+<summary>sport : Sport  </summary>
+
+* sport of the split  
+</details>
+
+<details>
+<summary>league : League  </summary>
+
+* league of the split  
+</details>
 
 </blockquote>
 </blockquote>
