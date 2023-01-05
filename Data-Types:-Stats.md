@@ -115,7 +115,9 @@ Stat types.
 | `gameLog` | string | No      | A gameLog stat, supports stat groups hitting, pitching. |
 | `pitchLog` | string | No      | A pitchLog stat, supports stat groups hitting, pitching. |
 | `playLog` | string | No      | A playLog stat, supports stat groups hitting, pitching. |
-| `vsPlayer` | string | No      | A playLog stat, supports stat groups hitting, pitching. Requires use of opposingPlayerId param. |
+| `vsPlayer` | string | No      | A vsPlayer stat, supports stat groups hitting, pitching. Requires use of opposingPlayerId param. |
+| `vsTeam` | string | No      | A vsTeam stat, supports stat groups hitting, pitching. Requires use of opposingTeamId param. |
+
 
 ### `Groups`
 -----------
@@ -282,4 +284,34 @@ intentionalwalks 0
 hits 2
 hitbypitch 0
 ...
+>>>
+>>> team_id = mlb.get_team_id('Seattle Mariners')[0]
+>>>
+>>> stats = ['season', 'seasonAdvanced']
+>>> groups = ['hitting']
+>>>
+>>> stats = mlb.get_team_stats(team_id, stats=stats, groups=groups)
+>>> season_hitting = stats['hitting']['season']
+>>> advanced_hitting = stats['hitting']['seasonadvanced']
+>>>
+>>>
+>>> for split in season_hitting.splits:
+...     for k, v in split.stat.__dict__.items():
+...         print(k, v)
+gamesplayed 162
+groundouts 1273
+airouts 1523
+runs 690
+doubles 229
+triples 19
+>>>
+>>> for split in advanced_hitting.splits:
+...     for k, v in split.stat.__dict__.items():
+...         print(k, v)
+...
+plateappearances 6117
+totalbases 2094
+leftonbase 1129
+sacbunts 9
+sacflies 45
 ```
