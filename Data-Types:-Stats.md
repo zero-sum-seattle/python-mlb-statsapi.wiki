@@ -167,21 +167,84 @@ Stat Groups.
 <summary>splits : list   </summary>
 
 * a list of split object 
+<blockquote>
 
+<details>
+<summary>season : int  </summary>
+
+* Season of the split  
+</details>
+
+<details>
+<summary>numteams : str  </summary>
+
+* number of teams for split  
+</details>
+
+<details>
+<summary>gametype : str  </summary>
+
+* gametype of split
+</details>
+
+<details>
+<summary>rank : int  </summary>
+
+* rank of split  
+</details>
+
+
+</blockquote>
 </blockquote>
 
 
 ## Example output from MLB stats api endpoint
 
 #### Mlb stats api Query:   
-```http://statsapi.mlb.com/api/v1/```
+```https://statsapi.mlb.com/api/v1/people/{id}/stats```
+```https://statsapi.mlb.com/api/v1/teams/{id}/stats```
 
 #### Equivelant with *python-mlb-statsapi*:   
+```python
+>>> mlb = mlbstatsapi.Mlb()
+>>>
+>>> player_id = mlb.get_people_id("Ty France")[0]
+>>>
+>>> stats = ['season', 'career']
+>>> groups = ['hitting', 'pitching']
+>>>
+>>> stat_dict = mlb.get_player_stats(player_id, stats=stats, groups=groups )
+>>> season_hitting_stat = stat_dict['hitting']['season']
+>>> career_pitching_stat = stat_dict['pitching']['career']
+>>>
+>>> for split in season_hitting_stat.splits:
+...     for k, v in split.stat.__dict__.items():
+...             print(k, v)
+gamesplayed 140
+groundouts 163
+airouts 148
+runs 65
+doubles 27
+triples 1
+homeruns 20
+strikeouts 94
+baseonballs 35
+...
+>>> for split in career_pitching_stat.splits:
+...     for k, v in split.stat.__dict__.items():
+...             print(k, v)
+gamesplayed 2
+gamesstarted 0
+groundouts 2
+airouts 4
+runs 1
+doubles 0
+triples 0
+homeruns 1
+strikeouts 0
+baseonballs 0
+intentionalwalks 0
+hits 2
+hitbypitch 0
+...
 ```
-import mlbstatsapi
-
-mlb = mlbstatsapi.Mlb()
-
-mlb.get_()
-```
-
